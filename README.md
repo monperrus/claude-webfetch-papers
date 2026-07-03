@@ -164,6 +164,28 @@ python3 test_webfetch_providers.py
 
 ## Reproducing The Codex Dataset
 
-There is no repo-local automation for Codex in this version of the project. The Codex dataset was recorded by opening the same URLs through Codex web access and classifying the result into the same taxonomy.
+The Codex harness is [`test_codex_web_access.py`](/home/martin/workspace/prototypes/webfetch-papers/test_codex_web_access.py). It runs the shared URL matrix through local `Codex CLI` web access via `codex exec --search` and writes normalized results to [`codex_web_status.json`](/home/martin/workspace/prototypes/webfetch-papers/codex_web_status.json).
 
-If you want this repo to support scripted Codex/OpenAI reruns, the next step is to add a second harness that uses the OpenAI Responses API plus whatever web access surface is available for the target environment, then emit a normalized combined JSON file for both agents.
+Requirements:
+
+```bash
+npx @openai/codex --version
+```
+
+Run:
+
+```bash
+python3 test_codex_web_access.py
+```
+
+Useful partial reruns:
+
+```bash
+python3 test_codex_web_access.py --match arxiv --limit 3
+python3 test_codex_web_access.py --match openreview
+```
+
+Notes:
+
+- The Codex runner uses the local CLI surface with `--search`, not the manual interactive workflow used to produce the first repo snapshot.
+- Because Codex web behavior can vary by model, auth state, and product surface, reruns should be treated as time-stamped measurements of this specific harness.

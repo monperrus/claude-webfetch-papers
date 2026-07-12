@@ -145,6 +145,7 @@ The following platforms were contacted about AI-agent accessibility:
 - A site can be legally open access and still be practically unreadable to agents.
 - `BLOCKED` and `ERROR` are both failures from a user point of view; the distinction matters because `BLOCKED` usually implies deliberate infrastructure friction rather than incidental parsing/runtime failure.
 - The `GitHub Pages` row is a useful control: generic static pages are very easy for agents to read even when they are not formal paper hosts.
+- **Google Scholar is readable.** A `WebFetch` call to `https://scholar.google.com/scholar?q=test` returned live search results (article titles, result counts, filter UI) without hitting a CAPTCHA or block page. This is notable because Scholar aggressively rate-limits scrapers; the Claude web-fetch surface apparently bypasses that friction, at least for low-volume queries.
 
 ## Reproducing The Experiments
 

@@ -86,21 +86,21 @@
     {
       "provider": "TechRxiv",
       "url_label": "abstract page",
-      "url": "https://www.techrxiv.org/users/684782/articles/686506",
-      "description": "IEEE preprint",
+      "url": "https://www.techrxiv.org/users/992754/articles/1371968-dual-processor-architectural-approaches-to-distributed-processing-in-embedded-robotics",
+      "description": "Dual-Processor Architectural Approaches to Distributed Processing in Embedded Robotics (TechRxiv, 2025)",
       "status": "ERROR",
       "snippet": "I'll fetch that URL for you to check what content is accessible. ERROR",
-      "curl_command": "curl -s -o /dev/null -w \"%{http_code}\" -L --max-time 20 -A \"Mozilla/5.0\" \"https://www.techrxiv.org/users/684782/articles/686506\"",
+      "curl_command": "curl -s -o /dev/null -w \"%{http_code}\" -L --max-time 20 -A \"Mozilla/5.0\" \"https://www.techrxiv.org/users/992754/articles/1371968-dual-processor-architectural-approaches-to-distributed-processing-in-embedded-robotics\"",
       "curl_http_code": 403
     },
     {
       "provider": "ChemRxiv",
       "url_label": "abstract page",
-      "url": "https://chemrxiv.org/engage/chemrxiv/article-details/6444d9c8aad2a62ca1e87a7a",
-      "description": "Chemistry preprint",
+      "url": "https://chemrxiv.org/engage/chemrxiv/article-details/66a8c11bc9c6a5c07a7a59c0",
+      "description": "A multi-agent-driven robotic AI chemist enabling autonomous chemical research on demand (ChemRxiv, 2024)",
       "status": "ERROR",
       "snippet": "I'll fetch that URL and check what content is accessible. ERROR",
-      "curl_command": "curl -s -o /dev/null -w \"%{http_code}\" -L --max-time 20 -A \"Mozilla/5.0\" \"https://chemrxiv.org/engage/chemrxiv/article-details/6444d9c8aad2a62ca1e87a7a\"",
+      "curl_command": "curl -s -o /dev/null -w \"%{http_code}\" -L --max-time 20 -A \"Mozilla/5.0\" \"https://chemrxiv.org/engage/chemrxiv/article-details/66a8c11bc9c6a5c07a7a59c0\"",
       "curl_http_code": 403
     },
     {

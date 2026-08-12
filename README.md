@@ -140,12 +140,9 @@ Akamai, etc.) actually keys off. Tested against the 12 baseline-403 URLs
   across every impersonation profile tried (`chrome124`, `chrome131`,
   `firefox133`, `safari184`) — consistent with a JS/managed-challenge gate
   that curl_cffi can't solve since it doesn't execute JavaScript.
-- **Profile choice matters, and popular profiles can be blocklisted.**
+- **Profile choice matters.**
   Zenodo's WAF specifically blocks curl_cffi's `chrome124` fingerprint
   (reproducible) while accepting `firefox133`.
-- **Bypassing the gate isn't the same as recovering content.** TechRxiv and
-  ChemRxiv went 403 → 404, not 200 — the bot wall was defeated, but the
-  specific article IDs in this repo's test matrix no longer resolve.
 
 ## Contacted Platforms
 

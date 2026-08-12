@@ -124,6 +124,29 @@ Key observations:
 - **HTTP 418** (I'm a teapot) from the IEEE stamp PDF endpoint is a deliberate bot-deflection signal.
 - **HTTP 406** from eLife and **HTTP 410** from CORE reader indicate content-negotiation failure and a removed page, respectively.
 
+### Is `curl_cffi` a workaround for the 403s?
+
+[`curl_cffi`](https://github.com/lexiforest/curl_cffi) impersonates a real
+browser's TLS/JA3 fingerprint and HTTP/2 header order, not just the
+`User-Agent` string, which is what most anti-bot fingerprinting (Cloudflare,
+Akamai, etc.) actually keys off. Tested against the 12 baseline-403 URLs
+(scripts: [`cffi_requests_test.py`](cffi_requests_test.py),
+[`cffi_isolation_test.py`](cffi_isolation_test.py); full writeup:
+[`cffi_requests_report.md`](cffi_requests_report.md)):
+
+- **Partial workaround: 7 of 12 (58%) flip to non-403** — medRxiv,
+  PREPRINTS.org, PeerJ, ACM DL (abstract), ACM DL (PDF), TechRxiv, ChemRxiv.
+- **Not universal.** SSRN, PhilArchive, and ResearchGate stay 403 (or 429)
+  across every impersonation profile tried (`chrome124`, `chrome131`,
+  `firefox133`, `safari184`) — consistent with a JS/managed-challenge gate
+  that curl_cffi can't solve since it doesn't execute JavaScript.
+- **Profile choice matters, and popular profiles can be blocklisted.**
+  Zenodo's WAF specifically blocks curl_cffi's `chrome124` fingerprint
+  (reproducible) while accepting `firefox133`.
+- **Bypassing the gate isn't the same as recovering content.** TechRxiv and
+  ChemRxiv went 403 → 404, not 200 — the bot wall was defeated, but the
+  specific article IDs in this repo's test matrix no longer resolve.
+
 ## Contacted Platforms
 
 The following platforms were contacted about AI-agent accessibility:

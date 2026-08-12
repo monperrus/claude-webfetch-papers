@@ -138,6 +138,7 @@ The following platforms were contacted about AI-agent accessibility:
 | HAL | `hal.support@ccsd.cnrs.fr` |
 | IEEE | `onlinesupport@ieee.org`, `ieeeai@ieee.org`  |
 | ACM DL | `dl-team@hq.acm.org` |
+| Zenodo | Web form |
 
 ## Notes On Interpretation
 

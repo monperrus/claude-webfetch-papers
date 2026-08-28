@@ -32,8 +32,6 @@ TESTS = [
      "Philosophy preprint"),
     ("PREPRINTS.org", "abstract page", "https://www.preprints.org/manuscript/202001.0009/v1",
      "Multi-disciplinary preprint"),
-    ("Internet Archive", "item page", "https://archive.org/details/cesarano2026-ai-agents-decline-free-beer-sigbovik",
-     "SIGBOVIK 2026 - item page"),
     ("Internet Archive", "PDF direct", "https://archive.org/download/cesarano2026-ai-agents-decline-free-beer-sigbovik/FULLTEXT01.pdf",
      "SIGBOVIK 2026 - direct PDF download"),
     ("Zenodo", "record page", "https://zenodo.org/records/8355191",

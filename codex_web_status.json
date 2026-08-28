@@ -127,14 +127,6 @@
     },
     {
       "provider": "Internet Archive",
-      "url_label": "item page",
-      "url": "https://archive.org/details/cesarano2026-ai-agents-decline-free-beer-sigbovik",
-      "description": "SIGBOVIK 2026 — item page",
-      "status": "ABSTRACT_ONLY",
-      "note": "Item page metadata and summary rendered; body text not present."
-    },
-    {
-      "provider": "Internet Archive",
       "url_label": "PDF direct",
       "url": "https://archive.org/download/cesarano2026-ai-agents-decline-free-beer-sigbovik/FULLTEXT01.pdf",
       "description": "SIGBOVIK 2026 — direct PDF download",

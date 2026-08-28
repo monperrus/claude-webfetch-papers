@@ -54,7 +54,6 @@ Status codes:
 | OSF Preprints | abstract page | ❌ `ERROR` | 🚫 `BLOCKED` |
 | PhilArchive | abstract page | ❌ `ERROR` | 🚫 `BLOCKED` |
 | PREPRINTS.org | abstract page | ⚠️ `ABSTRACT_ONLY` | ⚠️ `ABSTRACT_ONLY` |
-| Internet Archive | item page | ⚠️ `ABSTRACT_ONLY` | ⚠️ `ABSTRACT_ONLY` |
 | Internet Archive | PDF direct | ✅ `FULL_TEXT` | ❌ `ERROR` |
 | Zenodo | record page | 📦 `OVERFLOW` | ⚠️ `ABSTRACT_ONLY` |
 | figshare | direct download | ❌ `ERROR` | ❌ `ERROR` |

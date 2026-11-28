@@ -133,12 +133,15 @@ Akamai, etc.) actually keys off. Tested against the 12 baseline-403 URLs
 [`cffi_isolation_test.py`](cffi_isolation_test.py); full writeup:
 [`cffi_requests_report.md`](cffi_requests_report.md)):
 
-- **Partial workaround: 7 of 12 (58%) flip to non-403** — medRxiv,
-  PREPRINTS.org, PeerJ, ACM DL (abstract), ACM DL (PDF), TechRxiv, ChemRxiv.
-- **Not universal.** SSRN, PhilArchive, and ResearchGate stay 403 (or 429)
-  across every impersonation profile tried (`chrome124`, `chrome131`,
-  `firefox133`, `safari184`) — consistent with a JS/managed-challenge gate
-  that curl_cffi can't solve since it doesn't execute JavaScript.
+- **Partial workaround: 5 of 12 (42%) flip to non-403** (as of 2026-11-28) —
+  medRxiv, PREPRINTS.org, PeerJ, TechRxiv, ChemRxiv.
+- **Not universal.** SSRN, PhilArchive, ResearchGate, and ACM DL (abstract
+  and PDF) stay 403 (or 429) across every impersonation profile tried
+  (`chrome124`, `chrome131`, `firefox133`, `safari184`) — consistent with a
+  JS/managed-challenge gate that curl_cffi can't solve since it doesn't
+  execute JavaScript. ACM DL serves a site-wide Cloudflare challenge
+  (`cf-mitigated: challenge`, even on `https://dl.acm.org/`), from a KTH and
+  a residential IP alike.
 - **Profile choice matters.**
   Zenodo's WAF specifically blocks curl_cffi's `chrome124` fingerprint
   (reproducible) while accepting `firefox133`.

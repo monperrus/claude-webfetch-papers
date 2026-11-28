@@ -1,0 +1,425 @@
+{
+  "impersonate": "chrome124",
+  "results": [
+    {
+      "http_code": 200,
+      "final_url": "https://arxiv.org/abs/1706.03762",
+      "content_length": 44193,
+      "error": null,
+      "provider": "arXiv",
+      "url_label": "abstract page",
+      "url": "https://arxiv.org/abs/1706.03762",
+      "curl_http_code": 200
+    },
+    {
+      "http_code": 200,
+      "final_url": "https://arxiv.org/html/1706.03762",
+      "content_length": 187244,
+      "error": null,
+      "provider": "arXiv",
+      "url_label": "HTML full text",
+      "url": "https://arxiv.org/html/1706.03762",
+      "curl_http_code": 200
+    },
+    {
+      "http_code": 200,
+      "final_url": "https://arxiv.org/pdf/1706.03762",
+      "content_length": 2215244,
+      "error": null,
+      "provider": "arXiv",
+      "url_label": "PDF",
+      "url": "https://arxiv.org/pdf/1706.03762",
+      "curl_http_code": 200
+    },
+    {
+      "http_code": 200,
+      "final_url": "https://ar5iv.labs.arxiv.org/html/1706.03762",
+      "content_length": 167302,
+      "error": null,
+      "provider": "ar5iv",
+      "url_label": "HTML",
+      "url": "https://ar5iv.labs.arxiv.org/html/1706.03762",
+      "curl_http_code": 200
+    },
+    {
+      "http_code": 429,
+      "final_url": "https://www.biorxiv.org/content/10.1101/2020.02.07.937862v1.full",
+      "content_length": 12010,
+      "error": null,
+      "provider": "bioRxiv",
+      "url_label": "HTML full text",
+      "url": "https://www.biorxiv.org/content/10.1101/2020.02.07.937862v1.full",
+      "curl_http_code": 200
+    },
+    {
+      "http_code": 429,
+      "final_url": "https://www.biorxiv.org/content/10.1101/2020.02.07.937862v1.full.pdf",
+      "content_length": 11537,
+      "error": null,
+      "provider": "bioRxiv",
+      "url_label": "PDF",
+      "url": "https://www.biorxiv.org/content/10.1101/2020.02.07.937862v1.full.pdf",
+      "curl_http_code": 200
+    },
+    {
+      "http_code": 200,
+      "final_url": "https://www.medrxiv.org/content/10.1101/2020.04.09.20059360v1.full",
+      "content_length": 289501,
+      "error": null,
+      "provider": "medRxiv",
+      "url_label": "HTML full text",
+      "url": "https://www.medrxiv.org/content/10.1101/2020.04.09.20059360v1.full",
+      "curl_http_code": 403
+    },
+    {
+      "http_code": 403,
+      "final_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4582612",
+      "content_length": 6102,
+      "error": null,
+      "provider": "SSRN",
+      "url_label": "abstract page",
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4582612",
+      "curl_http_code": 403
+    },
+    {
+      "http_code": 200,
+      "final_url": "https://www.techrxiv.org/doi/full/10.36227/techrxiv.176650290.00170058/v1",
+      "content_length": 61838,
+      "error": null,
+      "provider": "TechRxiv",
+      "url_label": "abstract page",
+      "url": "https://www.techrxiv.org/users/992754/articles/1371968-dual-processor-architectural-approaches-to-distributed-processing-in-embedded-robotics",
+      "curl_http_code": 403
+    },
+    {
+      "http_code": 200,
+      "final_url": "https://chemrxiv.org/doi/full/10.26434/chemrxiv-2024-w953h-v2",
+      "content_length": 83178,
+      "error": null,
+      "provider": "ChemRxiv",
+      "url_label": "abstract page",
+      "url": "https://chemrxiv.org/engage/chemrxiv/article-details/66a8c11bc9c6a5c07a7a59c0",
+      "curl_http_code": 403
+    },
+    {
+      "http_code": 200,
+      "final_url": "https://osf.io/preprints/psyarxiv/9yf3a/",
+      "content_length": 4207,
+      "error": null,
+      "provider": "PsyArXiv",
+      "url_label": "abstract page",
+      "url": "https://psyarxiv.com/9yf3a/",
+      "curl_http_code": 200
+    },
+    {
+      "http_code": 404,
+      "final_url": "https://eartharxiv.org/repository/view/4518/",
+      "content_length": 5603,
+      "error": null,
+      "provider": "EarthArXiv",
+      "url_label": "abstract page",
+      "url": "https://eartharxiv.org/repository/view/4518/",
+      "curl_http_code": 404
+    },
+    {
+      "http_code": 200,
+      "final_url": "https://osf.io/preprints/socarxiv/s7gyu",
+      "content_length": 4207,
+      "error": null,
+      "provider": "OSF Preprints",
+      "url_label": "abstract page",
+      "url": "https://osf.io/preprints/socarxiv/s7gyu",
+      "curl_http_code": 200
+    },
+    {
+      "http_code": 403,
+      "final_url": "https://philarchive.org/rec/ANDTPO",
+      "content_length": 5990,
+      "error": null,
+      "provider": "PhilArchive",
+      "url_label": "abstract page",
+      "url": "https://philarchive.org/rec/ANDTPO",
+      "curl_http_code": 403
+    },
+    {
+      "http_code": 200,
+      "final_url": "https://www.preprints.org/manuscript/202001.0009/v1",
+      "content_length": 2783,
+      "error": null,
+      "provider": "PREPRINTS.org",
+      "url_label": "abstract page",
+      "url": "https://www.preprints.org/manuscript/202001.0009/v1",
+      "curl_http_code": 403
+    },
+    {
+      "http_code": 200,
+      "final_url": "https://archive.org/details/cesarano2026-ai-agents-decline-free-beer-sigbovik",
+      "content_length": 214497,
+      "error": null,
+      "provider": "Internet Archive",
+      "url_label": "item page",
+      "url": "https://archive.org/details/cesarano2026-ai-agents-decline-free-beer-sigbovik",
+      "curl_http_code": 200
+    },
+    {
+      "http_code": 200,
+      "final_url": "https://dn721903.ca.archive.org/0/items/cesarano2026-ai-agents-decline-free-beer-sigbovik/FULLTEXT01.pdf",
+      "content_length": 467808,
+      "error": null,
+      "provider": "Internet Archive",
+      "url_label": "PDF direct",
+      "url": "https://archive.org/download/cesarano2026-ai-agents-decline-free-beer-sigbovik/FULLTEXT01.pdf",
+      "curl_http_code": 200
+    },
+    {
+      "http_code": 403,
+      "final_url": "https://zenodo.org/records/8355191",
+      "content_length": 763,
+      "error": null,
+      "provider": "Zenodo",
+      "url_label": "record page",
+      "url": "https://zenodo.org/records/8355191",
+      "curl_http_code": 403
+    },
+    {
+      "http_code": 403,
+      "final_url": "https://zenodo.org/records/20738982",
+      "content_length": 763,
+      "error": null,
+      "provider": "Zenodo",
+      "url_label": "record page 2",
+      "url": "https://zenodo.org/records/20738982",
+      "curl_http_code": 403
+    },
+    {
+      "http_code": 202,
+      "final_url": "https://figshare.com/ndownloader/articles/25674000/versions/1",
+      "content_length": 2009,
+      "error": null,
+      "provider": "figshare",
+      "url_label": "direct download",
+      "url": "https://figshare.com/ndownloader/articles/25674000/versions/1",
+      "curl_http_code": 202
+    },
+    {
+      "http_code": 200,
+      "final_url": "https://hal.science/hal-04582397",
+      "content_length": 12612,
+      "error": null,
+      "provider": "HAL",
+      "url_label": "record page",
+      "url": "https://hal.science/hal-04582397",
+      "curl_http_code": 200
+    },
+    {
+      "http_code": 200,
+      "final_url": "https://hal.science/hal-04582397/document",
+      "content_length": 12612,
+      "error": null,
+      "provider": "HAL",
+      "url_label": "PDF direct",
+      "url": "https://hal.science/hal-04582397/document",
+      "curl_http_code": 200
+    },
+    {
+      "http_code": null,
+      "final_url": null,
+      "content_length": null,
+      "error": "Timeout: Failed to perform, curl: (28) Connection timed out after 20000 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
+      "provider": "DIVA Portal",
+      "url_label": "PDF direct",
+      "url": "https://kth.diva-portal.org/smash/get/diva2:1953484/FULLTEXT01.pdf",
+      "curl_http_code": 200
+    },
+    {
+      "http_code": 403,
+      "final_url": "https://core.ac.uk/reader/96721350",
+      "content_length": 5962,
+      "error": null,
+      "provider": "CORE",
+      "url_label": "reader page",
+      "url": "https://core.ac.uk/reader/96721350",
+      "curl_http_code": 410
+    },
+    {
+      "http_code": 200,
+      "final_url": "https://europepmc.org/article/PPR/PPR155699",
+      "content_length": 28185,
+      "error": null,
+      "provider": "Europe PMC",
+      "url_label": "article page",
+      "url": "https://europepmc.org/article/PPR/PPR155699",
+      "curl_http_code": 200
+    },
+    {
+      "http_code": 200,
+      "final_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7386622/",
+      "content_length": 20351,
+      "error": null,
+      "provider": "PubMed Central",
+      "url_label": "article page",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7386622/",
+      "curl_http_code": 200
+    },
+    {
+      "http_code": 200,
+      "final_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0230068",
+      "content_length": 210979,
+      "error": null,
+      "provider": "PLOS ONE",
+      "url_label": "article page",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0230068",
+      "curl_http_code": 200
+    },
+    {
+      "http_code": 404,
+      "final_url": "https://elifesciences.org/articles/84478",
+      "content_length": 89780,
+      "error": null,
+      "provider": "eLife",
+      "url_label": "article page",
+      "url": "https://elifesciences.org/articles/84478",
+      "curl_http_code": 406
+    },
+    {
+      "http_code": 200,
+      "final_url": "https://f1000research.com/articles/9-58",
+      "content_length": 315882,
+      "error": null,
+      "provider": "F1000Research",
+      "url_label": "article page",
+      "url": "https://f1000research.com/articles/9-58",
+      "curl_http_code": 200
+    },
+    {
+      "http_code": 200,
+      "final_url": "https://peerj.com/articles/13500/",
+      "content_length": 204618,
+      "error": null,
+      "provider": "PeerJ",
+      "url_label": "article page",
+      "url": "https://peerj.com/articles/13500/",
+      "curl_http_code": 403
+    },
+    {
+      "http_code": 200,
+      "final_url": "https://openreview.net/challenge?redirect=%2Fforum%3Fid%3DrJ4km2R5t7",
+      "content_length": 4787,
+      "error": null,
+      "provider": "OpenReview",
+      "url_label": "forum page",
+      "url": "https://openreview.net/forum?id=rJ4km2R5t7",
+      "curl_http_code": 200
+    },
+    {
+      "http_code": 200,
+      "final_url": "https://openreview.net/challenge?redirect=%2Fpdf%3Fid%3DrJ4km2R5t7",
+      "content_length": 4783,
+      "error": null,
+      "provider": "OpenReview",
+      "url_label": "PDF",
+      "url": "https://openreview.net/pdf?id=rJ4km2R5t7",
+      "curl_http_code": 200
+    },
+    {
+      "http_code": 202,
+      "final_url": "https://ieeexplore.ieee.org/document/10845793/",
+      "content_length": 2055,
+      "error": null,
+      "provider": "IEEE Xplore",
+      "url_label": "abstract page",
+      "url": "https://ieeexplore.ieee.org/document/10845793/",
+      "curl_http_code": null
+    },
+    {
+      "http_code": 200,
+      "final_url": "https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10845793",
+      "content_length": 8015,
+      "error": null,
+      "provider": "IEEE Xplore",
+      "url_label": "PDF (stamp)",
+      "url": "https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10845793",
+      "curl_http_code": null
+    },
+    {
+      "http_code": 200,
+      "final_url": "https://dl.acm.org/doi/10.1145/1294261.1294281",
+      "content_length": 164314,
+      "error": null,
+      "provider": "ACM DL",
+      "url_label": "abstract page",
+      "url": "https://dl.acm.org/doi/10.1145/1294261.1294281",
+      "curl_http_code": 403
+    },
+    {
+      "http_code": 200,
+      "final_url": "https://dl.acm.org/doi/pdf/10.1145/1294261.1294281",
+      "content_length": 894069,
+      "error": null,
+      "provider": "ACM DL",
+      "url_label": "PDF",
+      "url": "https://dl.acm.org/doi/pdf/10.1145/1294261.1294281",
+      "curl_http_code": 403
+    },
+    {
+      "http_code": 200,
+      "final_url": "https://aclanthology.org/2023.acl-long.1/",
+      "content_length": 46045,
+      "error": null,
+      "provider": "ACL Anthology",
+      "url_label": "abstract page",
+      "url": "https://aclanthology.org/2023.acl-long.1/",
+      "curl_http_code": 200
+    },
+    {
+      "http_code": 200,
+      "final_url": "https://aclanthology.org/2023.acl-long.1.pdf",
+      "content_length": 4602729,
+      "error": null,
+      "provider": "ACL Anthology",
+      "url_label": "PDF",
+      "url": "https://aclanthology.org/2023.acl-long.1.pdf",
+      "curl_http_code": 200
+    },
+    {
+      "http_code": 200,
+      "final_url": "https://proceedings.neurips.cc/paper_files/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf",
+      "content_length": 569417,
+      "error": null,
+      "provider": "NeurIPS",
+      "url_label": "Paper PDF",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf",
+      "curl_http_code": 200
+    },
+    {
+      "http_code": 202,
+      "final_url": "https://www.semanticscholar.org/paper/Attention-is-All-you-Need-Vaswani-Shazeer/204e3073870fae3d05bcbc2f6a8e263d9b72e776",
+      "content_length": 2061,
+      "error": null,
+      "provider": "Semantic Scholar",
+      "url_label": "paper page",
+      "url": "https://www.semanticscholar.org/paper/Attention-is-All-you-Need-Vaswani-Shazeer/204e3073870fae3d05bcbc2f6a8e263d9b72e776",
+      "curl_http_code": 202
+    },
+    {
+      "http_code": 200,
+      "final_url": "https://jalammar.github.io/illustrated-transformer/",
+      "content_length": 47552,
+      "error": null,
+      "provider": "GitHub Pages",
+      "url_label": "github.io page",
+      "url": "https://jalammar.github.io/illustrated-transformer/",
+      "curl_http_code": 200
+    },
+    {
+      "http_code": 403,
+      "final_url": "https://www.researchgate.net/publication/220365399",
+      "content_length": 1717,
+      "error": null,
+      "provider": "ResearchGate",
+      "url_label": "paper page",
+      "url": "https://www.researchgate.net/publication/220365399",
+      "curl_http_code": 403
+    }
+  ]
+}

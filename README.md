@@ -145,6 +145,30 @@ Akamai, etc.) actually keys off. Tested against the 12 baseline-403 URLs
 - **Profile choice matters.**
   Zenodo's WAF specifically blocks curl_cffi's `chrome124` fingerprint
   (reproducible) while accepting `firefox133`.
+- **Shrinking.** On 2026-12-12 TechRxiv and ChemRxiv also serve a
+  Cloudflare challenge to every curl_cffi profile, so only medRxiv,
+  PREPRINTS.org and PeerJ (with `firefox133`) still flip.
+
+### Can a headless challenge solver get past Cloudflare?
+
+15 of the 41 URLs are behind Cloudflare today (2026-12-12), and 9 of them
+challenge curl_cffi on every profile: bioRxiv HTML, SSRN, TechRxiv,
+ChemRxiv, PhilArchive, CORE, ACM DL abstract and PDF, ResearchGate. We ran
+[FlareSolverr](https://github.com/FlareSolverr/FlareSolverr) and
+[Byparr](https://github.com/ThePhaseless/Byparr) on them 4 times each
+(script: [`cloudflare_solver_test.py`](cloudflare_solver_test.py); writeup:
+[`cloudflare_solver_report.md`](cloudflare_solver_report.md)):
+
+- **Together they pass 8 of 9 at least once; ResearchGate never.**
+- **Byparr is the stronger solver** (bioRxiv 4/4, TechRxiv 3/4).
+  FlareSolverr mostly times out, but it is the one that passes ACM DL
+  abstract (4/4) and Europe PMC.
+- **Flaky**: the same URL flips between pass and timeout from one run to the next.
+- **No PDF bytes**: both return the browser's PDF viewer, not the file.
+- **Not a superset of curl_cffi**: medRxiv blocks both headless browsers but
+  serves curl_cffi.
+- SSRN, PhilArchive and CORE pass the challenge, but the page behind it is
+  "removed", "not found", or a 404: those test fixtures are dead.
 
 ## Contacted Platforms
 

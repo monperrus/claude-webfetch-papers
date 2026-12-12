@@ -1,0 +1,2268 @@
+{
+  "date": "2026-12-12",
+  "profiles": [
+    "firefox133",
+    "chrome131"
+  ],
+  "solvers": [
+    "flaresolverr",
+    "byparr"
+  ],
+  "results": [
+    {
+      "provider": "arXiv",
+      "url_label": "abstract page",
+      "url": "https://arxiv.org/abs/1706.03762",
+      "behind_cloudflare": false,
+      "cf_challenge_for_cffi": false,
+      "cffi": {
+        "firefox133": {
+          "http_code": 200,
+          "server": "Google Frontend",
+          "cf_ray": false,
+          "cf_mitigated": null,
+          "content_type": "text/html; charset=utf-8",
+          "length": 43644,
+          "challenge_text": false,
+          "title": "[1706.03762] Attention Is All You Need"
+        },
+        "chrome131": {
+          "http_code": 200,
+          "server": "Google Frontend",
+          "cf_ray": false,
+          "cf_mitigated": null,
+          "content_type": "text/html; charset=utf-8",
+          "length": 43644,
+          "challenge_text": false,
+          "title": "[1706.03762] Attention Is All You Need"
+        }
+      },
+      "solvers": {
+        "flaresolverr": {
+          "ok": true,
+          "api_http_code": 200,
+          "message": "Challenge not detected!",
+          "http_code": 200,
+          "final_url": "https://arxiv.org/abs/1706.03762",
+          "title": "[1706.03762] Attention Is All You Need",
+          "length": 43932,
+          "text_chars": 4956,
+          "challenge_text": false,
+          "cf_clearance": false
+        },
+        "byparr": {
+          "ok": true,
+          "api_http_code": 200,
+          "message": "Success",
+          "http_code": 200,
+          "final_url": "https://arxiv.org/abs/1706.03762",
+          "title": "[1706.03762] Attention Is All You Need",
+          "length": 43911,
+          "text_chars": 4956,
+          "challenge_text": false,
+          "cf_clearance": false
+        }
+      }
+    },
+    {
+      "provider": "arXiv",
+      "url_label": "HTML full text",
+      "url": "https://arxiv.org/html/1706.03762",
+      "behind_cloudflare": false,
+      "cf_challenge_for_cffi": false,
+      "cffi": {
+        "firefox133": {
+          "http_code": 200,
+          "server": "Google Frontend",
+          "cf_ray": false,
+          "cf_mitigated": null,
+          "content_type": "text/html; charset=utf-8",
+          "length": 188707,
+          "challenge_text": false,
+          "title": "Attention Is All You Need"
+        },
+        "chrome131": {
+          "http_code": 200,
+          "server": "Google Frontend",
+          "cf_ray": false,
+          "cf_mitigated": null,
+          "content_type": "text/html; charset=utf-8",
+          "length": 188707,
+          "challenge_text": false,
+          "title": "Attention Is All You Need"
+        }
+      },
+      "solvers": {
+        "flaresolverr": {
+          "ok": true,
+          "api_http_code": 200,
+          "message": "Challenge not detected!",
+          "http_code": 200,
+          "final_url": "https://arxiv.org/html/1706.03762",
+          "title": "Attention Is All You Need",
+          "length": 187951,
+          "text_chars": 43899,
+          "challenge_text": false,
+          "cf_clearance": false
+        },
+        "byparr": {
+          "ok": true,
+          "api_http_code": 200,
+          "message": "Success",
+          "http_code": 200,
+          "final_url": "https://arxiv.org/html/1706.03762",
+          "title": "Attention Is All You Need",
+          "length": 187924,
+          "text_chars": 43899,
+          "challenge_text": false,
+          "cf_clearance": false
+        }
+      }
+    },
+    {
+      "provider": "arXiv",
+      "url_label": "PDF",
+      "url": "https://arxiv.org/pdf/1706.03762",
+      "behind_cloudflare": false,
+      "cf_challenge_for_cffi": false,
+      "cffi": {
+        "firefox133": {
+          "http_code": 200,
+          "server": "Google Frontend",
+          "cf_ray": false,
+          "cf_mitigated": null,
+          "content_type": "application/pdf",
+          "length": 2215244,
+          "challenge_text": false,
+          "title": null
+        },
+        "chrome131": {
+          "http_code": 200,
+          "server": "Google Frontend",
+          "cf_ray": false,
+          "cf_mitigated": null,
+          "content_type": "application/pdf",
+          "length": 2215244,
+          "challenge_text": false,
+          "title": null
+        }
+      },
+      "solvers": {
+        "flaresolverr": {
+          "ok": true,
+          "api_http_code": 200,
+          "message": "Challenge not detected!",
+          "http_code": 200,
+          "final_url": "https://arxiv.org/pdf/1706.03762",
+          "title": null,
+          "length": 159,
+          "text_chars": 0,
+          "challenge_text": false,
+          "cf_clearance": false
+        },
+        "byparr": {
+          "ok": true,
+          "api_http_code": 200,
+          "message": "Success",
+          "http_code": 200,
+          "final_url": "https://arxiv.org/pdf/1706.03762",
+          "title": "1706.03762v7.pdf",
+          "length": 100403,
+          "text_chars": 6145,
+          "challenge_text": false,
+          "cf_clearance": false
+        }
+      }
+    },
+    {
+      "provider": "ar5iv",
+      "url_label": "HTML",
+      "url": "https://ar5iv.labs.arxiv.org/html/1706.03762",
+      "behind_cloudflare": false,
+      "cf_challenge_for_cffi": false,
+      "cffi": {
+        "firefox133": {
+          "http_code": 200,
+          "server": "nginx/1.18.0 (Ubuntu)",
+          "cf_ray": false,
+          "cf_mitigated": null,
+          "content_type": "text/html; charset=utf-8",
+          "length": 177513,
+          "challenge_text": false,
+          "title": "[1706.03762] Attention Is All You Need"
+        },
+        "chrome131": {
+          "http_code": 200,
+          "server": "nginx/1.18.0 (Ubuntu)",
+          "cf_ray": false,
+          "cf_mitigated": null,
+          "content_type": "text/html; charset=utf-8",
+          "length": 177513,
+          "challenge_text": false,
+          "title": "[1706.03762] Attention Is All You Need"
+        }
+      },
+      "solvers": {
+        "flaresolverr": {
+          "ok": true,
+          "api_http_code": 200,
+          "message": "Challenge not detected!",
+          "http_code": 200,
+          "final_url": "https://ar5iv.labs.arxiv.org/html/1706.03762",
+          "title": "[1706.03762] Attention Is All You Need",
+          "length": 177109,
+          "text_chars": 48183,
+          "challenge_text": false,
+          "cf_clearance": false
+        },
+        "byparr": {
+          "ok": true,
+          "api_http_code": 200,
+          "message": "Success",
+          "http_code": 200,
+          "final_url": "https://ar5iv.labs.arxiv.org/html/1706.03762",
+          "title": "[1706.03762] Attention Is All You Need",
+          "length": 177082,
+          "text_chars": 48183,
+          "challenge_text": false,
+          "cf_clearance": false
+        }
+      }
+    },
+    {
+      "provider": "bioRxiv",
+      "url_label": "HTML full text",
+      "url": "https://www.biorxiv.org/content/10.1101/2020.02.07.937862v1.full",
+      "behind_cloudflare": true,
+      "cf_challenge_for_cffi": true,
+      "cffi": {
+        "firefox133": {
+          "http_code": 403,
+          "server": "cloudflare",
+          "cf_ray": true,
+          "cf_mitigated": "challenge",
+          "content_type": "text/html; charset=UTF-8",
+          "length": 5735,
+          "challenge_text": true,
+          "title": "Just a moment..."
+        },
+        "chrome131": {
+          "http_code": 403,
+          "server": "cloudflare",
+          "cf_ray": true,
+          "cf_mitigated": "challenge",
+          "content_type": "text/html; charset=UTF-8",
+          "length": 5960,
+          "challenge_text": true,
+          "title": "Just a moment..."
+        }
+      },
+      "solvers": {
+        "flaresolverr": {
+          "ok": false,
+          "api_http_code": 500,
+          "message": "Error: Error solving the challenge. Timeout after 60.0 seconds.",
+          "http_code": null,
+          "final_url": null,
+          "title": null,
+          "length": 0,
+          "text_chars": 0,
+          "challenge_text": false,
+          "cf_clearance": false
+        },
+        "byparr": {
+          "ok": true,
+          "api_http_code": 200,
+          "message": "Success",
+          "http_code": 200,
+          "final_url": "https://www.biorxiv.org/content/10.1101/2020.02.07.937862v1.full",
+          "title": "Severe acute respiratory syndrome-related coronavirus: The species and its viruses \u2013 a statement of the Coronavirus Stud",
+          "length": 349281,
+          "text_chars": 59485,
+          "challenge_text": false,
+          "cf_clearance": true
+        }
+      }
+    },
+    {
+      "provider": "bioRxiv",
+      "url_label": "PDF",
+      "url": "https://www.biorxiv.org/content/10.1101/2020.02.07.937862v1.full.pdf",
+      "behind_cloudflare": true,
+      "cf_challenge_for_cffi": false,
+      "cffi": {
+        "firefox133": {
+          "http_code": 200,
+          "server": "cloudflare",
+          "cf_ray": true,
+          "cf_mitigated": null,
+          "content_type": "application/pdf",
+          "length": 948705,
+          "challenge_text": false,
+          "title": null
+        },
+        "chrome131": {
+          "http_code": 200,
+          "server": "cloudflare",
+          "cf_ray": true,
+          "cf_mitigated": null,
+          "content_type": "application/pdf",
+          "length": 948705,
+          "challenge_text": false,
+          "title": null
+        }
+      },
+      "solvers": {
+        "flaresolverr": {
+          "ok": true,
+          "api_http_code": 200,
+          "message": "Challenge not detected!",
+          "http_code": 200,
+          "final_url": "https://www.biorxiv.org/content/10.1101/2020.02.07.937862v1.full.pdf",
+          "title": null,
+          "length": 159,
+          "text_chars": 0,
+          "challenge_text": false,
+          "cf_clearance": false
+        },
+        "byparr": {
+          "ok": true,
+          "api_http_code": 200,
+          "message": "Success",
+          "http_code": 200,
+          "final_url": "https://www.biorxiv.org/content/10.1101/2020.02.07.937862v1.full.pdf",
+          "title": "Severe acute respiratory syndrome-related coronavirus: The species and its viruses \u2013 a statement of the Coronavirus Stud",
+          "length": 121828,
+          "text_chars": 7915,
+          "challenge_text": false,
+          "cf_clearance": false
+        }
+      }
+    },
+    {
+      "provider": "medRxiv",
+      "url_label": "HTML full text",
+      "url": "https://www.medrxiv.org/content/10.1101/2020.04.09.20059360v1.full",
+      "behind_cloudflare": true,
+      "cf_challenge_for_cffi": false,
+      "cffi": {
+        "firefox133": {
+          "http_code": 200,
+          "server": "cloudflare",
+          "cf_ray": true,
+          "cf_mitigated": null,
+          "content_type": "text/html; charset=utf-8",
+          "length": 300577,
+          "challenge_text": false,
+          "title": "Using random testing to manage a safe exit from the COVID-19 lockdown | medRxiv"
+        },
+        "chrome131": {
+          "http_code": 200,
+          "server": "cloudflare",
+          "cf_ray": true,
+          "cf_mitigated": null,
+          "content_type": "text/html; charset=utf-8",
+          "length": 300577,
+          "challenge_text": false,
+          "title": "Using random testing to manage a safe exit from the COVID-19 lockdown | medRxiv"
+        }
+      },
+      "solvers": {
+        "flaresolverr": {
+          "ok": false,
+          "api_http_code": 500,
+          "message": "Error: Error solving the challenge. Cloudflare has blocked this request. Probably your IP is banned for this site, check in your web browser.",
+          "http_code": null,
+          "final_url": null,
+          "title": null,
+          "length": 0,
+          "text_chars": 0,
+          "challenge_text": false,
+          "cf_clearance": false
+        },
+        "byparr": {
+          "ok": false,
+          "api_http_code": 408,
+          "message": "",
+          "http_code": null,
+          "final_url": null,
+          "title": null,
+          "length": 0,
+          "text_chars": 0,
+          "challenge_text": false,
+          "cf_clearance": false
+        }
+      }
+    },
+    {
+      "provider": "SSRN",
+      "url_label": "abstract page",
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4582612",
+      "behind_cloudflare": true,
+      "cf_challenge_for_cffi": true,
+      "cffi": {
+        "firefox133": {
+          "http_code": 403,
+          "server": "cloudflare",
+          "cf_ray": true,
+          "cf_mitigated": "challenge",
+          "content_type": "text/html; charset=UTF-8",
+          "length": 5750,
+          "challenge_text": true,
+          "title": "Just a moment..."
+        },
+        "chrome131": {
+          "http_code": 403,
+          "server": "cloudflare",
+          "cf_ray": true,
+          "cf_mitigated": "challenge",
+          "content_type": "text/html; charset=UTF-8",
+          "length": 5986,
+          "challenge_text": true,
+          "title": "Just a moment..."
+        }
+      },
+      "solvers": {
+        "flaresolverr": {
+          "ok": false,
+          "api_http_code": 500,
+          "message": "Error: Error solving the challenge. Timeout after 60.0 seconds.",
+          "http_code": null,
+          "final_url": null,
+          "title": null,
+          "length": 0,
+          "text_chars": 0,
+          "challenge_text": false,
+          "cf_clearance": false
+        },
+        "byparr": {
+          "ok": true,
+          "api_http_code": 200,
+          "message": "Success",
+          "http_code": 200,
+          "final_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4582612",
+          "title": "SSRN Electronic Library",
+          "length": 224319,
+          "text_chars": 3554,
+          "challenge_text": false,
+          "cf_clearance": true
+        }
+      }
+    },
+    {
+      "provider": "TechRxiv",
+      "url_label": "abstract page",
+      "url": "https://www.techrxiv.org/users/992754/articles/1371968-dual-processor-architectural-approaches-to-distributed-processing-in-embedded-robotics",
+      "behind_cloudflare": true,
+      "cf_challenge_for_cffi": true,
+      "cffi": {
+        "firefox133": {
+          "http_code": 403,
+          "server": "cloudflare",
+          "cf_ray": true,
+          "cf_mitigated": "challenge",
+          "content_type": "text/html; charset=UTF-8",
+          "length": 6106,
+          "challenge_text": true,
+          "title": "Just a moment..."
+        },
+        "chrome131": {
+          "http_code": 403,
+          "server": "cloudflare",
+          "cf_ray": true,
+          "cf_mitigated": "challenge",
+          "content_type": "text/html; charset=UTF-8",
+          "length": 6339,
+          "challenge_text": true,
+          "title": "Just a moment..."
+        }
+      },
+      "solvers": {
+        "flaresolverr": {
+          "ok": true,
+          "api_http_code": 200,
+          "message": "Challenge not detected!",
+          "http_code": 200,
+          "final_url": "https://www.techrxiv.org/doi/full/10.36227/techrxiv.176650290.00170058/v1",
+          "title": "Dual-Processor Architectural Approaches to Distributed Processing in Embedded Robotics | TechRxiv",
+          "length": 142007,
+          "text_chars": 5965,
+          "challenge_text": false,
+          "cf_clearance": true
+        },
+        "byparr": {
+          "ok": false,
+          "api_http_code": 408,
+          "message": "",
+          "http_code": null,
+          "final_url": null,
+          "title": null,
+          "length": 0,
+          "text_chars": 0,
+          "challenge_text": false,
+          "cf_clearance": false
+        }
+      }
+    },
+    {
+      "provider": "ChemRxiv",
+      "url_label": "abstract page",
+      "url": "https://chemrxiv.org/engage/chemrxiv/article-details/66a8c11bc9c6a5c07a7a59c0",
+      "behind_cloudflare": true,
+      "cf_challenge_for_cffi": true,
+      "cffi": {
+        "firefox133": {
+          "http_code": 403,
+          "server": "cloudflare",
+          "cf_ray": true,
+          "cf_mitigated": "challenge",
+          "content_type": "text/html; charset=UTF-8",
+          "length": 5842,
+          "challenge_text": true,
+          "title": "Just a moment..."
+        },
+        "chrome131": {
+          "http_code": 403,
+          "server": "cloudflare",
+          "cf_ray": true,
+          "cf_mitigated": "challenge",
+          "content_type": "text/html; charset=UTF-8",
+          "length": 6076,
+          "challenge_text": true,
+          "title": "Just a moment..."
+        }
+      },
+      "solvers": {
+        "flaresolverr": {
+          "ok": true,
+          "api_http_code": 200,
+          "message": "Challenge solved!",
+          "http_code": 200,
+          "final_url": "https://chemrxiv.org/doi/full/10.26434/chemrxiv-2024-w953h-v2",
+          "title": "A multi-agent-driven robotic AI chemist enabling autonomous chemical research on demand | ChemRxiv",
+          "length": 164188,
+          "text_chars": 9413,
+          "challenge_text": false,
+          "cf_clearance": true
+        },
+        "byparr": {
+          "ok": false,
+          "api_http_code": 408,
+          "message": "",
+          "http_code": null,
+          "final_url": null,
+          "title": null,
+          "length": 0,
+          "text_chars": 0,
+          "challenge_text": false,
+          "cf_clearance": false
+        }
+      }
+    },
+    {
+      "provider": "PsyArXiv",
+      "url_label": "abstract page",
+      "url": "https://psyarxiv.com/9yf3a/",
+      "behind_cloudflare": true,
+      "cf_challenge_for_cffi": false,
+      "cffi": {
+        "firefox133": {
+          "http_code": 404,
+          "server": "cloudflare",
+          "cf_ray": true,
+          "cf_mitigated": null,
+          "content_type": "text/html",
+          "length": 1994,
+          "challenge_text": false,
+          "title": "PsyArXiv"
+        },
+        "chrome131": {
+          "http_code": 404,
+          "server": "cloudflare",
+          "cf_ray": true,
+          "cf_mitigated": null,
+          "content_type": "text/html",
+          "length": 1994,
+          "challenge_text": false,
+          "title": "PsyArXiv"
+        }
+      },
+      "solvers": {
+        "flaresolverr": {
+          "ok": true,
+          "api_http_code": 200,
+          "message": "Challenge not detected!",
+          "http_code": 200,
+          "final_url": "https://www.psyarxiv.org/preprint/9yf3a",
+          "title": "PsyArXiv",
+          "length": 28339,
+          "text_chars": 494,
+          "challenge_text": false,
+          "cf_clearance": false
+        },
+        "byparr": {
+          "ok": true,
+          "api_http_code": 200,
+          "message": "Success",
+          "http_code": 200,
+          "final_url": "https://www.psyarxiv.org/preprint/9yf3a",
+          "title": "PsyArXiv \u00b7 Preprint not found",
+          "length": 29037,
+          "text_chars": 581,
+          "challenge_text": false,
+          "cf_clearance": false
+        }
+      }
+    },
+    {
+      "provider": "EarthArXiv",
+      "url_label": "abstract page",
+      "url": "https://eartharxiv.org/repository/view/4518/",
+      "behind_cloudflare": false,
+      "cf_challenge_for_cffi": false,
+      "cffi": {
+        "firefox133": {
+          "http_code": 404,
+          "server": "Apache/2.4.71 (Amazon Linux) OpenSSL/3.5.8 mod_wsgi/5.0.2 Python/3.11",
+          "cf_ray": false,
+          "cf_mitigated": null,
+          "content_type": "text/html; charset=utf-8",
+          "length": 5603,
+          "challenge_text": false,
+          "title": "EarthArXiv"
+        },
+        "chrome131": {
+          "http_code": 404,
+          "server": "Apache/2.4.71 (Amazon Linux) OpenSSL/3.5.8 mod_wsgi/5.0.2 Python/3.11",
+          "cf_ray": false,
+          "cf_mitigated": null,
+          "content_type": "text/html; charset=utf-8",
+          "length": 5603,
+          "challenge_text": false,
+          "title": "EarthArXiv"
+        }
+      },
+      "solvers": {
+        "flaresolverr": {
+          "ok": true,
+          "api_http_code": 200,
+          "message": "Challenge not detected!",
+          "http_code": 200,
+          "final_url": "https://eartharxiv.org/repository/view/4518/",
+          "title": "EarthArXiv",
+          "length": 5844,
+          "text_chars": 368,
+          "challenge_text": false,
+          "cf_clearance": false
+        },
+        "byparr": {
+          "ok": true,
+          "api_http_code": 200,
+          "message": "Success",
+          "http_code": 200,
+          "final_url": "https://eartharxiv.org/repository/view/4518/",
+          "title": "EarthArXiv",
+          "length": 5836,
+          "text_chars": 368,
+          "challenge_text": false,
+          "cf_clearance": false
+        }
+      }
+    },
+    {
+      "provider": "OSF Preprints",
+      "url_label": "abstract page",
+      "url": "https://osf.io/preprints/socarxiv/s7gyu",
+      "behind_cloudflare": false,
+      "cf_challenge_for_cffi": false,
+      "cffi": {
+        "firefox133": {
+          "http_code": 200,
+          "server": null,
+          "cf_ray": false,
+          "cf_mitigated": null,
+          "content_type": "text/html",
+          "length": 4207,
+          "challenge_text": false,
+          "title": "OSF"
+        },
+        "chrome131": {
+          "http_code": 200,
+          "server": null,
+          "cf_ray": false,
+          "cf_mitigated": null,
+          "content_type": "text/html",
+          "length": 4207,
+          "challenge_text": false,
+          "title": "OSF"
+        }
+      },
+      "solvers": {
+        "flaresolverr": {
+          "ok": true,
+          "api_http_code": 200,
+          "message": "Challenge not detected!",
+          "http_code": 200,
+          "final_url": "https://osf.io/preprints/socarxiv/s7gyu",
+          "title": "OSF",
+          "length": 20187,
+          "text_chars": 3,
+          "challenge_text": false,
+          "cf_clearance": false
+        },
+        "byparr": {
+          "ok": true,
+          "api_http_code": 200,
+          "message": "Success",
+          "http_code": 200,
+          "final_url": "https://osf.io/not-found",
+          "title": "OSF",
+          "length": 127300,
+          "text_chars": 638,
+          "challenge_text": false,
+          "cf_clearance": false
+        }
+      }
+    },
+    {
+      "provider": "PhilArchive",
+      "url_label": "abstract page",
+      "url": "https://philarchive.org/rec/ANDTPO",
+      "behind_cloudflare": true,
+      "cf_challenge_for_cffi": true,
+      "cffi": {
+        "firefox133": {
+          "http_code": 403,
+          "server": "cloudflare",
+          "cf_ray": true,
+          "cf_mitigated": "challenge",
+          "content_type": "text/html; charset=UTF-8",
+          "length": 5647,
+          "challenge_text": true,
+          "title": "Just a moment..."
+        },
+        "chrome131": {
+          "http_code": 403,
+          "server": "cloudflare",
+          "cf_ray": true,
+          "cf_mitigated": "challenge",
+          "content_type": "text/html; charset=UTF-8",
+          "length": 5882,
+          "challenge_text": true,
+          "title": "Just a moment..."
+        }
+      },
+      "solvers": {
+        "flaresolverr": {
+          "ok": false,
+          "api_http_code": 500,
+          "message": "Error: Error solving the challenge. Timeout after 60.0 seconds.",
+          "http_code": null,
+          "final_url": null,
+          "title": null,
+          "length": 0,
+          "text_chars": 0,
+          "challenge_text": false,
+          "cf_clearance": false
+        },
+        "byparr": {
+          "ok": true,
+          "api_http_code": 200,
+          "message": "Success",
+          "http_code": 200,
+          "final_url": "https://philarchive.org/rec/ANDTPO",
+          "title": "Not found - PhilArchive",
+          "length": 31233,
+          "text_chars": 3875,
+          "challenge_text": false,
+          "cf_clearance": true
+        }
+      }
+    },
+    {
+      "provider": "PREPRINTS.org",
+      "url_label": "abstract page",
+      "url": "https://www.preprints.org/manuscript/202001.0009/v1",
+      "behind_cloudflare": false,
+      "cf_challenge_for_cffi": false,
+      "cffi": {
+        "firefox133": {
+          "http_code": 200,
+          "server": null,
+          "cf_ray": false,
+          "cf_mitigated": null,
+          "content_type": "text/html",
+          "length": 2671,
+          "challenge_text": false,
+          "title": "&nbsp;"
+        },
+        "chrome131": {
+          "http_code": 200,
+          "server": null,
+          "cf_ray": false,
+          "cf_mitigated": null,
+          "content_type": "text/html",
+          "length": 2671,
+          "challenge_text": false,
+          "title": "&nbsp;"
+        }
+      },
+      "solvers": {
+        "flaresolverr": {
+          "ok": true,
+          "api_http_code": 200,
+          "message": "Challenge not detected!",
+          "http_code": 200,
+          "final_url": "https://www.preprints.org/manuscript/202001.0009/v1",
+          "title": "Imatinib Sets Pericyte Mosaic in the Retina[v1] | Preprints.org",
+          "length": 239095,
+          "text_chars": 63,
+          "challenge_text": false,
+          "cf_clearance": false
+        },
+        "byparr": {
+          "ok": true,
+          "api_http_code": 200,
+          "message": "Success",
+          "http_code": 200,
+          "final_url": "https://www.preprints.org/manuscript/202001.0009/v1",
+          "title": "Imatinib Sets Pericyte Mosaic in the Retina[v1] | Preprints.org",
+          "length": 439567,
+          "text_chars": 4882,
+          "challenge_text": false,
+          "cf_clearance": false
+        }
+      }
+    },
+    {
+      "provider": "Internet Archive",
+      "url_label": "PDF direct",
+      "url": "https://archive.org/download/cesarano2026-ai-agents-decline-free-beer-sigbovik/FULLTEXT01.pdf",
+      "behind_cloudflare": false,
+      "cf_challenge_for_cffi": false,
+      "cffi": {
+        "firefox133": {
+          "http_code": 200,
+          "server": "nginx",
+          "cf_ray": false,
+          "cf_mitigated": null,
+          "content_type": "application/pdf",
+          "length": 467808,
+          "challenge_text": false,
+          "title": null
+        },
+        "chrome131": {
+          "http_code": 200,
+          "server": "nginx",
+          "cf_ray": false,
+          "cf_mitigated": null,
+          "content_type": "application/pdf",
+          "length": 467808,
+          "challenge_text": false,
+          "title": null
+        }
+      },
+      "solvers": {
+        "flaresolverr": {
+          "ok": true,
+          "api_http_code": 200,
+          "message": "Challenge not detected!",
+          "http_code": 200,
+          "final_url": "https://dn721903.ca.archive.org/0/items/cesarano2026-ai-agents-decline-free-beer-sigbovik/FULLTEXT01.pdf",
+          "title": null,
+          "length": 159,
+          "text_chars": 0,
+          "challenge_text": false,
+          "cf_clearance": false
+        },
+        "byparr": {
+          "ok": true,
+          "api_http_code": 200,
+          "message": "Success",
+          "http_code": 200,
+          "final_url": "https://dn721903.ca.archive.org/0/items/cesarano2026-ai-agents-decline-free-beer-sigbovik/FULLTEXT01.pdf",
+          "title": "FULLTEXT01.pdf",
+          "length": 97705,
+          "text_chars": 5937,
+          "challenge_text": false,
+          "cf_clearance": false
+        }
+      }
+    },
+    {
+      "provider": "Zenodo",
+      "url_label": "record page",
+      "url": "https://zenodo.org/records/8355191",
+      "behind_cloudflare": false,
+      "cf_challenge_for_cffi": false,
+      "cffi": {
+        "firefox133": {
+          "http_code": 200,
+          "server": "nginx",
+          "cf_ray": false,
+          "cf_mitigated": null,
+          "content_type": "text/html; charset=utf-8",
+          "length": 914,
+          "challenge_text": true,
+          "title": "Verifying\u2026"
+        },
+        "chrome131": {
+          "http_code": 403,
+          "server": "nginx",
+          "cf_ray": false,
+          "cf_mitigated": null,
+          "content_type": "text/html; charset=utf-8",
+          "length": 763,
+          "challenge_text": false,
+          "title": "403 Forbidden"
+        }
+      },
+      "solvers": {
+        "flaresolverr": {
+          "ok": true,
+          "api_http_code": 200,
+          "message": "Challenge not detected!",
+          "http_code": 200,
+          "final_url": "https://zenodo.org/records/8355191",
+          "title": "\u00abpaaradox\u00bb: Eine intersektionale Analyse zum Einfluss gesellschaftlicher Narrative der Beziehungsgestaltung auf die Paar",
+          "length": 126048,
+          "text_chars": 5280,
+          "challenge_text": false,
+          "cf_clearance": false
+        },
+        "byparr": {
+          "ok": true,
+          "api_http_code": 200,
+          "message": "Success",
+          "http_code": 200,
+          "final_url": "https://zenodo.org/records/8355191",
+          "title": "\u00abpaaradox\u00bb: Eine intersektionale Analyse zum Einfluss gesellschaftlicher Narrative der Beziehungsgestaltung auf die Paar",
+          "length": 125992,
+          "text_chars": 5280,
+          "challenge_text": false,
+          "cf_clearance": false
+        }
+      }
+    },
+    {
+      "provider": "Zenodo",
+      "url_label": "record page 2",
+      "url": "https://zenodo.org/records/20738982",
+      "behind_cloudflare": false,
+      "cf_challenge_for_cffi": false,
+      "cffi": {
+        "firefox133": {
+          "http_code": 200,
+          "server": "nginx",
+          "cf_ray": false,
+          "cf_mitigated": null,
+          "content_type": "text/html; charset=utf-8",
+          "length": 914,
+          "challenge_text": true,
+          "title": "Verifying\u2026"
+        },
+        "chrome131": {
+          "http_code": 403,
+          "server": "nginx",
+          "cf_ray": false,
+          "cf_mitigated": null,
+          "content_type": "text/html; charset=utf-8",
+          "length": 763,
+          "challenge_text": false,
+          "title": "403 Forbidden"
+        }
+      },
+      "solvers": {
+        "flaresolverr": {
+          "ok": true,
+          "api_http_code": 200,
+          "message": "Challenge not detected!",
+          "http_code": 200,
+          "final_url": "https://zenodo.org/records/20738982",
+          "title": "Registry, Compiler, and Cloud Memory: Toward a New Generation of Agent Architecture Centered on an Agent Operating Syste",
+          "length": 131429,
+          "text_chars": 7037,
+          "challenge_text": false,
+          "cf_clearance": false
+        },
+        "byparr": {
+          "ok": true,
+          "api_http_code": 200,
+          "message": "Success",
+          "http_code": 200,
+          "final_url": "https://zenodo.org/records/20738982",
+          "title": "Registry, Compiler, and Cloud Memory: Toward a New Generation of Agent Architecture Centered on an Agent Operating Syste",
+          "length": 131331,
+          "text_chars": 7005,
+          "challenge_text": false,
+          "cf_clearance": false
+        }
+      }
+    },
+    {
+      "provider": "figshare",
+      "url_label": "direct download",
+      "url": "https://figshare.com/ndownloader/articles/25674000/versions/1",
+      "behind_cloudflare": false,
+      "cf_challenge_for_cffi": false,
+      "cffi": {
+        "firefox133": {
+          "http_code": 202,
+          "server": "awselb/2.0",
+          "cf_ray": false,
+          "cf_mitigated": null,
+          "content_type": "text/html; charset=UTF-8",
+          "length": 1995,
+          "challenge_text": false,
+          "title": ""
+        },
+        "chrome131": {
+          "http_code": 202,
+          "server": "awselb/2.0",
+          "cf_ray": false,
+          "cf_mitigated": null,
+          "content_type": "text/html; charset=UTF-8",
+          "length": 1995,
+          "challenge_text": false,
+          "title": ""
+        }
+      },
+      "solvers": {
+        "flaresolverr": {
+          "ok": true,
+          "api_http_code": 200,
+          "message": "Challenge not detected!",
+          "http_code": 200,
+          "final_url": "https://figshare.com/ndownloader/articles/25674000/versions/1",
+          "title": "",
+          "length": 1978,
+          "text_chars": 157,
+          "challenge_text": false,
+          "cf_clearance": false
+        },
+        "byparr": {
+          "ok": true,
+          "api_http_code": 200,
+          "message": "Success",
+          "http_code": 200,
+          "final_url": "https://figshare.com/ndownloader/articles/25674000/versions/1",
+          "title": "",
+          "length": 1970,
+          "text_chars": 157,
+          "challenge_text": false,
+          "cf_clearance": false
+        }
+      }
+    },
+    {
+      "provider": "HAL",
+      "url_label": "record page",
+      "url": "https://hal.science/hal-04582397",
+      "behind_cloudflare": false,
+      "cf_challenge_for_cffi": false,
+      "cffi": {
+        "firefox133": {
+          "http_code": 200,
+          "server": null,
+          "cf_ray": false,
+          "cf_mitigated": null,
+          "content_type": "text/html; charset=utf-8",
+          "length": 12580,
+          "challenge_text": false,
+          "title": "Making sure you&#39;re not a bot!"
+        },
+        "chrome131": {
+          "http_code": 200,
+          "server": null,
+          "cf_ray": false,
+          "cf_mitigated": null,
+          "content_type": "text/html; charset=utf-8",
+          "length": 12612,
+          "challenge_text": false,
+          "title": "Making sure you&#39;re not a bot!"
+        }
+      },
+      "solvers": {
+        "flaresolverr": {
+          "ok": true,
+          "api_http_code": 200,
+          "message": "Challenge not detected!",
+          "http_code": 200,
+          "final_url": "https://hal.science/hal-04582397",
+          "title": "Making sure you're not a bot!",
+          "length": 12603,
+          "text_chars": 1465,
+          "challenge_text": false,
+          "cf_clearance": false
+        },
+        "byparr": {
+          "ok": true,
+          "api_http_code": 200,
+          "message": "Success",
+          "http_code": 200,
+          "final_url": "https://hal.science/hal-04582397",
+          "title": "view-index - Not Found Archive ouverte HAL",
+          "length": 75042,
+          "text_chars": 6259,
+          "challenge_text": false,
+          "cf_clearance": false
+        }
+      }
+    },
+    {
+      "provider": "HAL",
+      "url_label": "PDF direct",
+      "url": "https://hal.science/hal-04582397/document",
+      "behind_cloudflare": false,
+      "cf_challenge_for_cffi": false,
+      "cffi": {
+        "firefox133": {
+          "http_code": 200,
+          "server": null,
+          "cf_ray": false,
+          "cf_mitigated": null,
+          "content_type": "text/html; charset=utf-8",
+          "length": 12580,
+          "challenge_text": false,
+          "title": "Making sure you&#39;re not a bot!"
+        },
+        "chrome131": {
+          "http_code": 200,
+          "server": null,
+          "cf_ray": false,
+          "cf_mitigated": null,
+          "content_type": "text/html; charset=utf-8",
+          "length": 12613,
+          "challenge_text": false,
+          "title": "Making sure you&#39;re not a bot!"
+        }
+      },
+      "solvers": {
+        "flaresolverr": {
+          "ok": true,
+          "api_http_code": 200,
+          "message": "Challenge not detected!",
+          "http_code": 200,
+          "final_url": "https://hal.science/hal-04582397/document",
+          "title": "Making sure you're not a bot!",
+          "length": 12628,
+          "text_chars": 1465,
+          "challenge_text": false,
+          "cf_clearance": false
+        },
+        "byparr": {
+          "ok": true,
+          "api_http_code": 200,
+          "message": "Success",
+          "http_code": 200,
+          "final_url": "https://hal.science/hal-04582397/document",
+          "title": "Making sure you're not a bot!",
+          "length": 12599,
+          "text_chars": 1465,
+          "challenge_text": false,
+          "cf_clearance": false
+        }
+      }
+    },
+    {
+      "provider": "DIVA Portal",
+      "url_label": "PDF direct",
+      "url": "https://kth.diva-portal.org/smash/get/diva2:1953484/FULLTEXT01.pdf",
+      "behind_cloudflare": false,
+      "cf_challenge_for_cffi": false,
+      "cffi": {
+        "firefox133": {
+          "http_code": 200,
+          "server": "WildFly/11",
+          "cf_ray": false,
+          "cf_mitigated": null,
+          "content_type": "application/pdf",
+          "length": 486295,
+          "challenge_text": false,
+          "title": null
+        },
+        "chrome131": {
+          "http_code": 200,
+          "server": "WildFly/11",
+          "cf_ray": false,
+          "cf_mitigated": null,
+          "content_type": "application/pdf",
+          "length": 486295,
+          "challenge_text": false,
+          "title": null
+        }
+      },
+      "solvers": {
+        "flaresolverr": {
+          "ok": true,
+          "api_http_code": 200,
+          "message": "Challenge not detected!",
+          "http_code": 200,
+          "final_url": "https://kth.diva-portal.org/smash/get/diva2:1953484/FULLTEXT01.pdf",
+          "title": null,
+          "length": 159,
+          "text_chars": 0,
+          "challenge_text": false,
+          "cf_clearance": false
+        },
+        "byparr": {
+          "ok": true,
+          "api_http_code": 200,
+          "message": "Success",
+          "http_code": 200,
+          "final_url": "https://kth.diva-portal.org/smash/get/diva2:1953484/FULLTEXT01.pdf",
+          "title": "FULLTEXT01.pdf",
+          "length": 146908,
+          "text_chars": 9060,
+          "challenge_text": false,
+          "cf_clearance": false
+        }
+      }
+    },
+    {
+      "provider": "CORE",
+      "url_label": "reader page",
+      "url": "https://core.ac.uk/reader/96721350",
+      "behind_cloudflare": true,
+      "cf_challenge_for_cffi": true,
+      "cffi": {
+        "firefox133": {
+          "http_code": 403,
+          "server": "cloudflare",
+          "cf_ray": true,
+          "cf_mitigated": "challenge",
+          "content_type": "text/html; charset=UTF-8",
+          "length": 5614,
+          "challenge_text": true,
+          "title": "Just a moment..."
+        },
+        "chrome131": {
+          "http_code": 403,
+          "server": "cloudflare",
+          "cf_ray": true,
+          "cf_mitigated": "challenge",
+          "content_type": "text/html; charset=UTF-8",
+          "length": 5839,
+          "challenge_text": true,
+          "title": "Just a moment..."
+        }
+      },
+      "solvers": {
+        "flaresolverr": {
+          "ok": false,
+          "api_http_code": 500,
+          "message": "Error: Error solving the challenge. Timeout after 60.0 seconds.",
+          "http_code": null,
+          "final_url": null,
+          "title": null,
+          "length": 0,
+          "text_chars": 0,
+          "challenge_text": false,
+          "cf_clearance": false
+        },
+        "byparr": {
+          "ok": true,
+          "api_http_code": 200,
+          "message": "Success",
+          "http_code": 200,
+          "final_url": "https://core.ac.uk/reader/96721350",
+          "title": "CORE Reader",
+          "length": 35876,
+          "text_chars": 45,
+          "challenge_text": false,
+          "cf_clearance": true
+        }
+      }
+    },
+    {
+      "provider": "Europe PMC",
+      "url_label": "article page",
+      "url": "https://europepmc.org/article/PPR/PPR155699",
+      "behind_cloudflare": true,
+      "cf_challenge_for_cffi": false,
+      "cffi": {
+        "firefox133": {
+          "http_code": 200,
+          "server": "cloudflare",
+          "cf_ray": true,
+          "cf_mitigated": null,
+          "content_type": "text/html;charset=UTF-8",
+          "length": 28791,
+          "challenge_text": false,
+          "title": "Europe PMC"
+        },
+        "chrome131": {
+          "http_code": 403,
+          "server": "cloudflare",
+          "cf_ray": true,
+          "cf_mitigated": "challenge",
+          "content_type": "text/html; charset=UTF-8",
+          "length": 5934,
+          "challenge_text": true,
+          "title": "Just a moment..."
+        }
+      },
+      "solvers": {
+        "flaresolverr": {
+          "ok": true,
+          "api_http_code": 200,
+          "message": "Challenge not detected!",
+          "http_code": 200,
+          "final_url": "https://europepmc.org/article/PPR/PPR155699",
+          "title": "Socio-Demographic Characteristics Associated With Emotional and Social Loneliness Among Older Adults in Five European Co",
+          "length": 64883,
+          "text_chars": 4689,
+          "challenge_text": false,
+          "cf_clearance": true
+        },
+        "byparr": {
+          "ok": false,
+          "api_http_code": 408,
+          "message": "",
+          "http_code": null,
+          "final_url": null,
+          "title": null,
+          "length": 0,
+          "text_chars": 0,
+          "challenge_text": false,
+          "cf_clearance": false
+        }
+      }
+    },
+    {
+      "provider": "PubMed Central",
+      "url_label": "article page",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7386622/",
+      "behind_cloudflare": false,
+      "cf_challenge_for_cffi": false,
+      "cffi": {
+        "firefox133": {
+          "http_code": 203,
+          "server": "Microsoft-IIS/10.0",
+          "cf_ray": false,
+          "cf_mitigated": null,
+          "content_type": "text/html; charset=utf-8",
+          "length": 5581,
+          "challenge_text": false,
+          "title": "pmc.ncbi.nlm.nih.gov"
+        },
+        "chrome131": {
+          "http_code": 203,
+          "server": "Microsoft-IIS/10.0",
+          "cf_ray": false,
+          "cf_mitigated": null,
+          "content_type": "text/html; charset=utf-8",
+          "length": 5581,
+          "challenge_text": false,
+          "title": "pmc.ncbi.nlm.nih.gov"
+        }
+      },
+      "solvers": {
+        "flaresolverr": {
+          "ok": true,
+          "api_http_code": 200,
+          "message": "Challenge not detected!",
+          "http_code": 200,
+          "final_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7386622/",
+          "title": "How do midwives facilitate women to give birth during physiological second stage of labour? A systematic review - PMC",
+          "length": 311472,
+          "text_chars": 109251,
+          "challenge_text": false,
+          "cf_clearance": false
+        },
+        "byparr": {
+          "ok": true,
+          "api_http_code": 200,
+          "message": "Success",
+          "http_code": 200,
+          "final_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7386622/",
+          "title": "pmc.ncbi.nlm.nih.gov",
+          "length": 5559,
+          "text_chars": 147,
+          "challenge_text": false,
+          "cf_clearance": false
+        }
+      }
+    },
+    {
+      "provider": "PLOS ONE",
+      "url_label": "article page",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0230068",
+      "behind_cloudflare": false,
+      "cf_challenge_for_cffi": false,
+      "cffi": {
+        "firefox133": {
+          "http_code": 200,
+          "server": "Apache",
+          "cf_ray": false,
+          "cf_mitigated": null,
+          "content_type": "text/html;charset=UTF-8",
+          "length": 211269,
+          "challenge_text": false,
+          "title": "Influence of competition on performance factors in under-19 soccer players at national league level | PLOS One"
+        },
+        "chrome131": {
+          "http_code": 200,
+          "server": "Apache",
+          "cf_ray": false,
+          "cf_mitigated": null,
+          "content_type": "text/html;charset=UTF-8",
+          "length": 211269,
+          "challenge_text": false,
+          "title": "Influence of competition on performance factors in under-19 soccer players at national league level | PLOS One"
+        }
+      },
+      "solvers": {
+        "flaresolverr": {
+          "ok": true,
+          "api_http_code": 200,
+          "message": "Challenge not detected!",
+          "http_code": 200,
+          "final_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0230068",
+          "title": "Influence of competition on performance factors in under-19 soccer players at national league level | PLOS One",
+          "length": 2423364,
+          "text_chars": 48569,
+          "challenge_text": false,
+          "cf_clearance": false
+        },
+        "byparr": {
+          "ok": true,
+          "api_http_code": 200,
+          "message": "Success",
+          "http_code": 200,
+          "final_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0230068",
+          "title": "Influence of competition on performance factors in under-19 soccer players at national league level | PLOS One",
+          "length": 2423249,
+          "text_chars": 48569,
+          "challenge_text": false,
+          "cf_clearance": false
+        }
+      }
+    },
+    {
+      "provider": "eLife",
+      "url_label": "article page",
+      "url": "https://elifesciences.org/articles/84478",
+      "behind_cloudflare": false,
+      "cf_challenge_for_cffi": false,
+      "cffi": {
+        "firefox133": {
+          "http_code": 200,
+          "server": null,
+          "cf_ray": false,
+          "cf_mitigated": null,
+          "content_type": "text/html; charset=utf-8",
+          "length": 3038,
+          "challenge_text": false,
+          "title": "Client Challenge"
+        },
+        "chrome131": {
+          "http_code": 200,
+          "server": null,
+          "cf_ray": false,
+          "cf_mitigated": null,
+          "content_type": "text/html; charset=utf-8",
+          "length": 3038,
+          "challenge_text": false,
+          "title": "Client Challenge"
+        }
+      },
+      "solvers": {
+        "flaresolverr": {
+          "ok": true,
+          "api_http_code": 200,
+          "message": "Challenge not detected!",
+          "http_code": 200,
+          "final_url": "https://elifesciences.org/articles/84478",
+          "title": "Client Challenge",
+          "length": 3153,
+          "text_chars": 303,
+          "challenge_text": false,
+          "cf_clearance": false
+        },
+        "byparr": {
+          "ok": true,
+          "api_http_code": 200,
+          "message": "Success",
+          "http_code": 200,
+          "final_url": "https://elifesciences.org/articles/84478",
+          "title": "Client Challenge",
+          "length": 7755,
+          "text_chars": 332,
+          "challenge_text": false,
+          "cf_clearance": false
+        }
+      }
+    },
+    {
+      "provider": "F1000Research",
+      "url_label": "article page",
+      "url": "https://f1000research.com/articles/9-58",
+      "behind_cloudflare": true,
+      "cf_challenge_for_cffi": false,
+      "cffi": {
+        "firefox133": {
+          "http_code": 200,
+          "server": "cloudflare",
+          "cf_ray": true,
+          "cf_mitigated": null,
+          "content_type": "text/html;charset=UTF-8",
+          "length": 315883,
+          "challenge_text": false,
+          "title": "Current routines for antibiotic prophylaxis prior... | F1000Research"
+        },
+        "chrome131": {
+          "http_code": 200,
+          "server": "cloudflare",
+          "cf_ray": true,
+          "cf_mitigated": null,
+          "content_type": "text/html;charset=UTF-8",
+          "length": 315883,
+          "challenge_text": false,
+          "title": "Current routines for antibiotic prophylaxis prior... | F1000Research"
+        }
+      },
+      "solvers": {
+        "flaresolverr": {
+          "ok": true,
+          "api_http_code": 200,
+          "message": "Challenge not detected!",
+          "http_code": 200,
+          "final_url": "https://f1000research.com/articles/9-58",
+          "title": "Current routines for antibiotic prophylaxis prior... | F1000Research",
+          "length": 362711,
+          "text_chars": 64537,
+          "challenge_text": false,
+          "cf_clearance": false
+        },
+        "byparr": {
+          "ok": true,
+          "api_http_code": 200,
+          "message": "Success",
+          "http_code": 200,
+          "final_url": "https://f1000research.com/articles/9-58",
+          "title": "Current routines for antibiotic prophylaxis prior... | F1000Research",
+          "length": 366040,
+          "text_chars": 66025,
+          "challenge_text": false,
+          "cf_clearance": false
+        }
+      }
+    },
+    {
+      "provider": "PeerJ",
+      "url_label": "article page",
+      "url": "https://peerj.com/articles/13500/",
+      "behind_cloudflare": true,
+      "cf_challenge_for_cffi": false,
+      "cffi": {
+        "firefox133": {
+          "http_code": 200,
+          "server": "cloudflare",
+          "cf_ray": true,
+          "cf_mitigated": null,
+          "content_type": "text/html; charset=UTF-8",
+          "length": 204109,
+          "challenge_text": false,
+          "title": "PeerJ Prevalence of food addiction using the Yale-C scale in Mexican children with overweight and obesity"
+        },
+        "chrome131": {
+          "http_code": 403,
+          "server": "cloudflare",
+          "cf_ray": true,
+          "cf_mitigated": "challenge",
+          "content_type": "text/html; charset=UTF-8",
+          "length": 5879,
+          "challenge_text": true,
+          "title": "Just a moment..."
+        }
+      },
+      "solvers": {
+        "flaresolverr": {
+          "ok": true,
+          "api_http_code": 200,
+          "message": "Challenge not detected!",
+          "http_code": 200,
+          "final_url": "https://peerj.com/articles/13500/",
+          "title": "PeerJ Prevalence of food addiction using the Yale-C scale in Mexican children with overweight and obesity",
+          "length": 362416,
+          "text_chars": 36754,
+          "challenge_text": false,
+          "cf_clearance": false
+        },
+        "byparr": {
+          "ok": true,
+          "api_http_code": 200,
+          "message": "Success",
+          "http_code": 200,
+          "final_url": "https://peerj.com/articles/13500/",
+          "title": "PeerJ Prevalence of food addiction using the Yale-C scale in Mexican children with overweight and obesity",
+          "length": 362455,
+          "text_chars": 36417,
+          "challenge_text": false,
+          "cf_clearance": false
+        }
+      }
+    },
+    {
+      "provider": "OpenReview",
+      "url_label": "forum page",
+      "url": "https://openreview.net/forum?id=rJ4km2R5t7",
+      "behind_cloudflare": false,
+      "cf_challenge_for_cffi": false,
+      "cffi": {
+        "firefox133": {
+          "http_code": 200,
+          "server": "nginx",
+          "cf_ray": false,
+          "cf_mitigated": null,
+          "content_type": "text/html; charset=utf-8",
+          "length": 4787,
+          "challenge_text": false,
+          "title": "Verifying your browser | OpenReview"
+        },
+        "chrome131": {
+          "http_code": 200,
+          "server": "nginx",
+          "cf_ray": false,
+          "cf_mitigated": null,
+          "content_type": "text/html; charset=utf-8",
+          "length": 4787,
+          "challenge_text": false,
+          "title": "Verifying your browser | OpenReview"
+        }
+      },
+      "solvers": {
+        "flaresolverr": {
+          "ok": true,
+          "api_http_code": 200,
+          "message": "Challenge not detected!",
+          "http_code": 200,
+          "final_url": "https://openreview.net/challenge?redirect=%2Fforum%3Fid%3DrJ4km2R5t7",
+          "title": "Verifying your browser | OpenReview",
+          "length": 4876,
+          "text_chars": 282,
+          "challenge_text": false,
+          "cf_clearance": false
+        },
+        "byparr": {
+          "ok": true,
+          "api_http_code": 200,
+          "message": "Success",
+          "http_code": 200,
+          "final_url": "https://openreview.net/challenge?redirect=%2Fforum%3Fid%3DrJ4km2R5t7",
+          "title": "Verifying your browser | OpenReview",
+          "length": 5416,
+          "text_chars": 282,
+          "challenge_text": false,
+          "cf_clearance": false
+        }
+      }
+    },
+    {
+      "provider": "OpenReview",
+      "url_label": "PDF",
+      "url": "https://openreview.net/pdf?id=rJ4km2R5t7",
+      "behind_cloudflare": false,
+      "cf_challenge_for_cffi": false,
+      "cffi": {
+        "firefox133": {
+          "http_code": 200,
+          "server": "nginx",
+          "cf_ray": false,
+          "cf_mitigated": null,
+          "content_type": "text/html; charset=utf-8",
+          "length": 4783,
+          "challenge_text": false,
+          "title": "Verifying your browser | OpenReview"
+        },
+        "chrome131": {
+          "http_code": 200,
+          "server": "nginx",
+          "cf_ray": false,
+          "cf_mitigated": null,
+          "content_type": "text/html; charset=utf-8",
+          "length": 4783,
+          "challenge_text": false,
+          "title": "Verifying your browser | OpenReview"
+        }
+      },
+      "solvers": {
+        "flaresolverr": {
+          "ok": true,
+          "api_http_code": 200,
+          "message": "Challenge not detected!",
+          "http_code": 200,
+          "final_url": "https://openreview.net/challenge?redirect=%2Fpdf%3Fid%3DrJ4km2R5t7",
+          "title": "Verifying your browser | OpenReview",
+          "length": 4872,
+          "text_chars": 282,
+          "challenge_text": false,
+          "cf_clearance": false
+        },
+        "byparr": {
+          "ok": true,
+          "api_http_code": 200,
+          "message": "Success",
+          "http_code": 200,
+          "final_url": "https://openreview.net/challenge?redirect=%2Fpdf%3Fid%3DrJ4km2R5t7",
+          "title": "Verifying your browser | OpenReview",
+          "length": 5412,
+          "text_chars": 282,
+          "challenge_text": false,
+          "cf_clearance": false
+        }
+      }
+    },
+    {
+      "provider": "IEEE Xplore",
+      "url_label": "abstract page",
+      "url": "https://ieeexplore.ieee.org/document/10845793/",
+      "behind_cloudflare": false,
+      "cf_challenge_for_cffi": false,
+      "cffi": {
+        "firefox133": {
+          "http_code": 202,
+          "server": "CloudFront",
+          "cf_ray": false,
+          "cf_mitigated": null,
+          "content_type": "text/html; charset=UTF-8",
+          "length": 2056,
+          "challenge_text": false,
+          "title": ""
+        },
+        "chrome131": {
+          "http_code": 202,
+          "server": "CloudFront",
+          "cf_ray": false,
+          "cf_mitigated": null,
+          "content_type": "text/html; charset=UTF-8",
+          "length": 2056,
+          "challenge_text": false,
+          "title": ""
+        }
+      },
+      "solvers": {
+        "flaresolverr": {
+          "ok": true,
+          "api_http_code": 200,
+          "message": "Challenge not detected!",
+          "http_code": 200,
+          "final_url": "https://ieeexplore.ieee.org/document/10845793",
+          "title": "<!---->Close this consent banner<!---->",
+          "length": 415823,
+          "text_chars": 56863,
+          "challenge_text": false,
+          "cf_clearance": false
+        },
+        "byparr": {
+          "ok": true,
+          "api_http_code": 200,
+          "message": "Success",
+          "http_code": 200,
+          "final_url": "https://ieeexplore.ieee.org/document/10845793",
+          "title": "<!---->Close this consent banner<!---->",
+          "length": 419071,
+          "text_chars": 56863,
+          "challenge_text": false,
+          "cf_clearance": false
+        }
+      }
+    },
+    {
+      "provider": "IEEE Xplore",
+      "url_label": "PDF (stamp)",
+      "url": "https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10845793",
+      "behind_cloudflare": false,
+      "cf_challenge_for_cffi": false,
+      "cffi": {
+        "firefox133": {
+          "http_code": 200,
+          "server": null,
+          "cf_ray": false,
+          "cf_mitigated": null,
+          "content_type": "text/html;charset=UTF-8",
+          "length": 8244,
+          "challenge_text": false,
+          "title": "IEEE Xplore Full-Text PDF:"
+        },
+        "chrome131": {
+          "http_code": 200,
+          "server": null,
+          "cf_ray": false,
+          "cf_mitigated": null,
+          "content_type": "text/html;charset=UTF-8",
+          "length": 8244,
+          "challenge_text": false,
+          "title": "IEEE Xplore Full-Text PDF:"
+        }
+      },
+      "solvers": {
+        "flaresolverr": {
+          "ok": true,
+          "api_http_code": 200,
+          "message": "Challenge not detected!",
+          "http_code": 200,
+          "final_url": "https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10845793",
+          "title": "IEEE Xplore Full-Text PDF:",
+          "length": 14038,
+          "text_chars": 26,
+          "challenge_text": false,
+          "cf_clearance": false
+        },
+        "byparr": {
+          "ok": true,
+          "api_http_code": 200,
+          "message": "Success",
+          "http_code": 200,
+          "final_url": "https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10845793",
+          "title": "IEEE Xplore Full-Text PDF:",
+          "length": 14012,
+          "text_chars": 26,
+          "challenge_text": false,
+          "cf_clearance": false
+        }
+      }
+    },
+    {
+      "provider": "ACM DL",
+      "url_label": "abstract page",
+      "url": "https://dl.acm.org/doi/10.1145/1294261.1294281",
+      "behind_cloudflare": true,
+      "cf_challenge_for_cffi": true,
+      "cffi": {
+        "firefox133": {
+          "http_code": 403,
+          "server": "cloudflare",
+          "cf_ray": true,
+          "cf_mitigated": "challenge",
+          "content_type": "text/html; charset=UTF-8",
+          "length": 5714,
+          "challenge_text": true,
+          "title": "Just a moment..."
+        },
+        "chrome131": {
+          "http_code": 403,
+          "server": "cloudflare",
+          "cf_ray": true,
+          "cf_mitigated": "challenge",
+          "content_type": "text/html; charset=UTF-8",
+          "length": 5945,
+          "challenge_text": true,
+          "title": "Just a moment..."
+        }
+      },
+      "solvers": {
+        "flaresolverr": {
+          "ok": true,
+          "api_http_code": 200,
+          "message": "Challenge not detected!",
+          "http_code": 200,
+          "final_url": "https://dl.acm.org/doi/10.1145/1294261.1294281",
+          "title": "Dynamo | Proceedings of twenty-first ACM SIGOPS symposium on Operating systems principles",
+          "length": 205000,
+          "text_chars": 23590,
+          "challenge_text": false,
+          "cf_clearance": true
+        },
+        "byparr": {
+          "ok": false,
+          "api_http_code": 408,
+          "message": "",
+          "http_code": null,
+          "final_url": null,
+          "title": null,
+          "length": 0,
+          "text_chars": 0,
+          "challenge_text": false,
+          "cf_clearance": false
+        }
+      }
+    },
+    {
+      "provider": "ACM DL",
+      "url_label": "PDF",
+      "url": "https://dl.acm.org/doi/pdf/10.1145/1294261.1294281",
+      "behind_cloudflare": true,
+      "cf_challenge_for_cffi": true,
+      "cffi": {
+        "firefox133": {
+          "http_code": 403,
+          "server": "cloudflare",
+          "cf_ray": true,
+          "cf_mitigated": "challenge",
+          "content_type": "text/html; charset=UTF-8",
+          "length": 5725,
+          "challenge_text": true,
+          "title": "Just a moment..."
+        },
+        "chrome131": {
+          "http_code": 403,
+          "server": "cloudflare",
+          "cf_ray": true,
+          "cf_mitigated": "challenge",
+          "content_type": "text/html; charset=UTF-8",
+          "length": 5957,
+          "challenge_text": true,
+          "title": "Just a moment..."
+        }
+      },
+      "solvers": {
+        "flaresolverr": {
+          "ok": true,
+          "api_http_code": 200,
+          "message": "Challenge not detected!",
+          "http_code": 200,
+          "final_url": "https://dl.acm.org/doi/pdf/10.1145/1294261.1294281",
+          "title": null,
+          "length": 159,
+          "text_chars": 0,
+          "challenge_text": false,
+          "cf_clearance": false
+        },
+        "byparr": {
+          "ok": true,
+          "api_http_code": 200,
+          "message": "Success",
+          "http_code": 200,
+          "final_url": "https://dl.acm.org/doi/pdf/10.1145/1294261.1294281",
+          "title": "Microsoft Word - sosp067-decandia1.doc - 1294261.1294281.pdf",
+          "length": 118432,
+          "text_chars": 8578,
+          "challenge_text": false,
+          "cf_clearance": false
+        }
+      }
+    },
+    {
+      "provider": "ACL Anthology",
+      "url_label": "abstract page",
+      "url": "https://aclanthology.org/2023.acl-long.1/",
+      "behind_cloudflare": false,
+      "cf_challenge_for_cffi": false,
+      "cffi": {
+        "firefox133": {
+          "http_code": 200,
+          "server": "Apache/2.4.58 (Ubuntu)",
+          "cf_ray": false,
+          "cf_mitigated": null,
+          "content_type": "text/html; charset=utf-8",
+          "length": 47325,
+          "challenge_text": false,
+          "title": "One Cannot Stand for Everyone! Leveraging Multiple User Simulators to train Task-oriented Dialogue Systems - ACL Antholo"
+        },
+        "chrome131": {
+          "http_code": 200,
+          "server": "Apache/2.4.58 (Ubuntu)",
+          "cf_ray": false,
+          "cf_mitigated": null,
+          "content_type": "text/html; charset=utf-8",
+          "length": 47325,
+          "challenge_text": false,
+          "title": "One Cannot Stand for Everyone! Leveraging Multiple User Simulators to train Task-oriented Dialogue Systems - ACL Antholo"
+        }
+      },
+      "solvers": {
+        "flaresolverr": {
+          "ok": true,
+          "api_http_code": 200,
+          "message": "Challenge not detected!",
+          "http_code": 200,
+          "final_url": "https://aclanthology.org/2023.acl-long.1/",
+          "title": "One Cannot Stand for Everyone! Leveraging Multiple User Simulators to train Task-oriented Dialogue Systems - ACL Antholo",
+          "length": 47729,
+          "text_chars": 16516,
+          "challenge_text": false,
+          "cf_clearance": false
+        },
+        "byparr": {
+          "ok": true,
+          "api_http_code": 200,
+          "message": "Success",
+          "http_code": 200,
+          "final_url": "https://aclanthology.org/2023.acl-long.1/",
+          "title": "One Cannot Stand for Everyone! Leveraging Multiple User Simulators to train Task-oriented Dialogue Systems - ACL Antholo",
+          "length": 47718,
+          "text_chars": 16516,
+          "challenge_text": false,
+          "cf_clearance": false
+        }
+      }
+    },
+    {
+      "provider": "ACL Anthology",
+      "url_label": "PDF",
+      "url": "https://aclanthology.org/2023.acl-long.1.pdf",
+      "behind_cloudflare": false,
+      "cf_challenge_for_cffi": false,
+      "cffi": {
+        "firefox133": {
+          "http_code": 200,
+          "server": "Apache/2.4.58 (Ubuntu)",
+          "cf_ray": false,
+          "cf_mitigated": null,
+          "content_type": "application/pdf",
+          "length": 4602729,
+          "challenge_text": false,
+          "title": null
+        },
+        "chrome131": {
+          "http_code": 200,
+          "server": "Apache/2.4.58 (Ubuntu)",
+          "cf_ray": false,
+          "cf_mitigated": null,
+          "content_type": "application/pdf",
+          "length": 4602729,
+          "challenge_text": false,
+          "title": null
+        }
+      },
+      "solvers": {
+        "flaresolverr": {
+          "ok": true,
+          "api_http_code": 200,
+          "message": "Challenge not detected!",
+          "http_code": 200,
+          "final_url": "https://aclanthology.org/2023.acl-long.1.pdf",
+          "title": null,
+          "length": 159,
+          "text_chars": 0,
+          "challenge_text": false,
+          "cf_clearance": false
+        },
+        "byparr": {
+          "ok": true,
+          "api_http_code": 200,
+          "message": "Success",
+          "http_code": 200,
+          "final_url": "https://aclanthology.org/2023.acl-long.1.pdf",
+          "title": "2023.acl-long.1.pdf",
+          "length": 127982,
+          "text_chars": 7241,
+          "challenge_text": false,
+          "cf_clearance": false
+        }
+      }
+    },
+    {
+      "provider": "NeurIPS",
+      "url_label": "Paper PDF",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf",
+      "behind_cloudflare": false,
+      "cf_challenge_for_cffi": false,
+      "cffi": {
+        "firefox133": {
+          "http_code": 200,
+          "server": "Apache/2.4.68 (Debian)",
+          "cf_ray": false,
+          "cf_mitigated": null,
+          "content_type": "application/pdf",
+          "length": 569417,
+          "challenge_text": false,
+          "title": null
+        },
+        "chrome131": {
+          "http_code": 200,
+          "server": "Apache/2.4.68 (Debian)",
+          "cf_ray": false,
+          "cf_mitigated": null,
+          "content_type": "application/pdf",
+          "length": 569417,
+          "challenge_text": false,
+          "title": null
+        }
+      },
+      "solvers": {
+        "flaresolverr": {
+          "ok": true,
+          "api_http_code": 200,
+          "message": "Challenge not detected!",
+          "http_code": 200,
+          "final_url": "https://proceedings.neurips.cc/paper_files/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf",
+          "title": null,
+          "length": 159,
+          "text_chars": 0,
+          "challenge_text": false,
+          "cf_clearance": false
+        },
+        "byparr": {
+          "ok": true,
+          "api_http_code": 200,
+          "message": "Success",
+          "http_code": 200,
+          "final_url": "https://proceedings.neurips.cc/paper_files/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf",
+          "title": "Attention is All you Need - NIPS-2017-attention-is-all-you-need-Paper.pdf",
+          "length": 98145,
+          "text_chars": 5802,
+          "challenge_text": false,
+          "cf_clearance": false
+        }
+      }
+    },
+    {
+      "provider": "Semantic Scholar",
+      "url_label": "paper page",
+      "url": "https://www.semanticscholar.org/paper/Attention-is-All-you-Need-Vaswani-Shazeer/204e3073870fae3d05bcbc2f6a8e263d9b72e776",
+      "behind_cloudflare": false,
+      "cf_challenge_for_cffi": false,
+      "cffi": {
+        "firefox133": {
+          "http_code": 202,
+          "server": "CloudFront",
+          "cf_ray": false,
+          "cf_mitigated": null,
+          "content_type": "text/html; charset=UTF-8",
+          "length": 2066,
+          "challenge_text": false,
+          "title": ""
+        },
+        "chrome131": {
+          "http_code": 202,
+          "server": "CloudFront",
+          "cf_ray": false,
+          "cf_mitigated": null,
+          "content_type": "text/html; charset=UTF-8",
+          "length": 2066,
+          "challenge_text": false,
+          "title": ""
+        }
+      },
+      "solvers": {
+        "flaresolverr": {
+          "ok": true,
+          "api_http_code": 200,
+          "message": "Challenge not detected!",
+          "http_code": 200,
+          "final_url": "https://www.semanticscholar.org/paper/Attention-is-All-you-Need-Vaswani-Shazeer/204e3073870fae3d05bcbc2f6a8e263d9b72e776",
+          "title": "[PDF] Attention is All you Need | Semantic Scholar",
+          "length": 887818,
+          "text_chars": 12243,
+          "challenge_text": false,
+          "cf_clearance": false
+        },
+        "byparr": {
+          "ok": true,
+          "api_http_code": 200,
+          "message": "Success",
+          "http_code": 200,
+          "final_url": "https://www.semanticscholar.org/paper/Attention-is-All-you-Need-Vaswani-Shazeer/204e3073870fae3d05bcbc2f6a8e263d9b72e776",
+          "title": "[PDF] Attention is All you Need | Semantic Scholar",
+          "length": 961896,
+          "text_chars": 12243,
+          "challenge_text": false,
+          "cf_clearance": false
+        }
+      }
+    },
+    {
+      "provider": "GitHub Pages",
+      "url_label": "github.io page",
+      "url": "https://jalammar.github.io/illustrated-transformer/",
+      "behind_cloudflare": false,
+      "cf_challenge_for_cffi": false,
+      "cffi": {
+        "firefox133": {
+          "http_code": 200,
+          "server": "GitHub.com",
+          "cf_ray": false,
+          "cf_mitigated": null,
+          "content_type": "text/html; charset=utf-8",
+          "length": 47552,
+          "challenge_text": false,
+          "title": "The Illustrated Transformer \u2013 Jay Alammar \u2013 Visualizing machine learning one concept at a time."
+        },
+        "chrome131": {
+          "http_code": 200,
+          "server": "GitHub.com",
+          "cf_ray": false,
+          "cf_mitigated": null,
+          "content_type": "text/html; charset=utf-8",
+          "length": 47552,
+          "challenge_text": false,
+          "title": "The Illustrated Transformer \u2013 Jay Alammar \u2013 Visualizing machine learning one concept at a time."
+        }
+      },
+      "solvers": {
+        "flaresolverr": {
+          "ok": true,
+          "api_http_code": 200,
+          "message": "Challenge not detected!",
+          "http_code": 200,
+          "final_url": "https://jalammar.github.io/illustrated-transformer/",
+          "title": "The Illustrated Transformer \u2013 Jay Alammar \u2013 Visualizing machine learning one concept at a time.",
+          "length": 46949,
+          "text_chars": 25832,
+          "challenge_text": false,
+          "cf_clearance": false
+        },
+        "byparr": {
+          "ok": true,
+          "api_http_code": 200,
+          "message": "Success",
+          "http_code": 200,
+          "final_url": "https://jalammar.github.io/illustrated-transformer/",
+          "title": "The Illustrated Transformer \u2013 Jay Alammar \u2013 Visualizing machine learning one concept at a time.",
+          "length": 46951,
+          "text_chars": 25832,
+          "challenge_text": false,
+          "cf_clearance": false
+        }
+      }
+    },
+    {
+      "provider": "ResearchGate",
+      "url_label": "paper page",
+      "url": "https://www.researchgate.net/publication/220365399",
+      "behind_cloudflare": true,
+      "cf_challenge_for_cffi": true,
+      "cffi": {
+        "firefox133": {
+          "http_code": 403,
+          "server": "cloudflare",
+          "cf_ray": true,
+          "cf_mitigated": null,
+          "content_type": "text/html;charset=utf-8",
+          "length": 1890,
+          "challenge_text": true,
+          "title": "researchgate.net"
+        },
+        "chrome131": {
+          "http_code": 403,
+          "server": "cloudflare",
+          "cf_ray": true,
+          "cf_mitigated": "challenge",
+          "content_type": "text/html; charset=UTF-8",
+          "length": 23393,
+          "challenge_text": true,
+          "title": "ResearchGate - Temporarily Unavailable"
+        }
+      },
+      "solvers": {
+        "flaresolverr": {
+          "ok": true,
+          "api_http_code": 200,
+          "message": "Challenge not detected!",
+          "http_code": 200,
+          "final_url": "https://www.researchgate.net/publication/220365399",
+          "title": "researchgate.net",
+          "length": 2830,
+          "text_chars": 16,
+          "challenge_text": true,
+          "cf_clearance": true
+        },
+        "byparr": {
+          "ok": true,
+          "api_http_code": 200,
+          "message": "Success",
+          "http_code": 200,
+          "final_url": "https://www.researchgate.net/publication/220365399",
+          "title": "researchgate.net",
+          "length": 2733,
+          "text_chars": 16,
+          "challenge_text": true,
+          "cf_clearance": true
+        }
+      }
+    }
+  ]
+}

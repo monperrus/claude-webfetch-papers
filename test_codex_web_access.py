@@ -12,7 +12,7 @@ from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
 
-from paper_access_common import ICON, STATUS_ORDER, TESTS
+from paper_access_common import ICON, STATUS_ORDER, merge_results, select_tests
 
 OUT_DIR = Path(__file__).parent
 DEFAULT_MODEL = "gpt-5.5"
@@ -50,22 +50,6 @@ Task:
 Keep `note` short and factual. If you cannot directly verify the conclusion from the URL content, do not guess `FULL_TEXT`."""
 
 
-def select_tests(match: str | None, limit: int | None) -> list[tuple[str, str, str, str]]:
-    selected = TESTS
-    if match:
-        needle = match.lower()
-        selected = [
-            test for test in selected
-            if needle in test[0].lower()
-            or needle in test[1].lower()
-            or needle in test[2].lower()
-            or needle in test[3].lower()
-        ]
-    if limit is not None:
-        selected = selected[:limit]
-    return selected
-
-
 def run_codex(prompt: str, model: str, timeout_seconds: int) -> dict[str, str]:
     with tempfile.TemporaryDirectory(prefix="codex-webfetch-") as tmpdir:
         tmpdir_path = Path(tmpdir)
@@ -90,6 +74,7 @@ def run_codex(prompt: str, model: str, timeout_seconds: int) -> dict[str, str]:
         completed = subprocess.run(
             cmd,
             cwd=OUT_DIR,
+            stdin=subprocess.DEVNULL,  # else `codex exec` waits for EOF on an inherited pipe
             capture_output=True,
             text=True,
             timeout=timeout_seconds,
@@ -144,7 +129,8 @@ def main() -> None:
     parser.add_argument("--output", type=Path, default=DEFAULT_OUTPUT,
                         help=f"Output JSON path (default: {DEFAULT_OUTPUT.name})")
     parser.add_argument("--match",
-                        help="Substring filter over provider, label, URL, or description.")
+                        help="Substring filter over provider, label, URL, or description. With it "
+                             "(or --limit), the rows run replace the same rows in --output; the others are kept.")
     parser.add_argument("--limit", type=int,
                         help="Only run the first N matching tests.")
     parser.add_argument("--timeout", type=int, default=DEFAULT_TIMEOUT_SECONDS,
@@ -177,12 +163,15 @@ def main() -> None:
             "url_label": url_label,
             "url": url,
             "description": description,
+            "model": args.model,
             "status": outcome["status"],
             "note": outcome["note"],
             "snippet": outcome["snippet"],
         })
         time.sleep(args.delay)
 
+    if args.match or args.limit is not None:
+        results = merge_results(args.output, results)
     payload = {
         "generated_at": datetime.now(timezone.utc).isoformat(),
         "agent": "Codex",

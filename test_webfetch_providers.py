@@ -11,6 +11,7 @@ Status codes:
   ERROR          – network failure, timeout, or unexpected failure
 """
 
+import argparse
 import json
 import re
 import time
@@ -20,7 +21,14 @@ from pathlib import Path
 
 import anthropic
 
-from paper_access_common import ICON, STATUS_ORDER, TESTS
+from paper_access_common import (
+    CURL_COMMAND,
+    ICON,
+    STATUS_ORDER,
+    curl_http_code,
+    merge_results,
+    select_tests,
+)
 
 CREDENTIALS_FILE = Path.home() / ".claude" / ".credentials.json"
 MODEL = "claude-haiku-4-5-20251001"
@@ -102,16 +110,24 @@ def fetch_one(client: anthropic.Anthropic, url: str) -> tuple[str, str]:
 # ── Main ──────────────────────────────────────────────────────────────────────
 
 def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--match", help="Only URLs whose provider/label/URL/description contains this; "
+                        "their rows replace the same rows in the output, the others are kept")
+    args = parser.parse_args()
+    tests = select_tests(args.match)
+    if not tests:
+        raise SystemExit("No tests matched the requested filters.")
+
     creds = json.loads(CREDENTIALS_FILE.read_text())
     token = creds.get("claudeAiOauth", {}).get("accessToken")
     if not token:
         raise SystemExit(f"No claudeAiOauth.accessToken in {CREDENTIALS_FILE}")
     client = anthropic.Anthropic(auth_token=token)
 
-    print(f"Testing {len(TESTS)} URLs across {len({t[0] for t in TESTS})} providers\n")
+    print(f"Testing {len(tests)} URLs across {len({t[0] for t in tests})} providers\n")
     results = []
 
-    for provider, url_label, url, description in TESTS:
+    for provider, url_label, url, description in tests:
         print(f"  {provider:20} {url_label:20} ", end="", flush=True)
         status, snippet = fetch_one(client, url)
         print(f"{ICON.get(status,'?')} {status}")
@@ -119,16 +135,19 @@ def main():
             "provider": provider, "url_label": url_label,
             "url": url, "description": description,
             "status": status, "snippet": snippet,
+            "curl_command": CURL_COMMAND.format(url=url),
+            "curl_http_code": curl_http_code(url),
         })
         time.sleep(1)
 
-    # Write outputs
+    out = OUT_DIR / "webfetch_preprint_status.json"
+    if args.match:
+        results = merge_results(out, results)
     payload = {
         "generated_at": datetime.now(timezone.utc).isoformat(),
         "model": MODEL, "tool": "web_fetch_20260209", "results": results,
     }
-    (OUT_DIR / "webfetch_preprint_status.json").write_text(
-        json.dumps(payload, indent=2, ensure_ascii=False))
+    out.write_text(json.dumps(payload, indent=2, ensure_ascii=False) + "\n")
 
     print(f"\nWrote webfetch_preprint_status.json")
     counts = Counter(r["status"] for r in results)

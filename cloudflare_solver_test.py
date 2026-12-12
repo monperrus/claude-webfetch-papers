@@ -29,7 +29,7 @@ from pathlib import Path
 import requests
 from curl_cffi import requests as cffi_requests
 
-from paper_access_common import TESTS
+from paper_access_common import merge_results, select_tests
 
 OUT_FILE = Path(__file__).parent / "cloudflare_solver_status.json"
 SOLVERS = {
@@ -162,25 +162,23 @@ def run_one(test: tuple, save_dir: Path | None) -> dict:
 def main() -> None:
     ap = argparse.ArgumentParser(description=(__doc__ or "").split("\n\n")[0])
     ap.add_argument("--match", help="substring filter on provider/url_label")
-    ap.add_argument("--out", type=Path, help=f"JSON output (default {OUT_FILE.name}, "
-                    "not written with --match unless --out is given)")
+    ap.add_argument("--out", type=Path, help=f"JSON output (default {OUT_FILE.name}; "
+                    "with --match and no --out, the rows run replace the same rows in it)")
     ap.add_argument("--save-dir", type=Path, help="save each solver's HTML here")
     args = ap.parse_args()
     if args.save_dir:
         args.save_dir.mkdir(parents=True, exist_ok=True)
-    tests = TESTS
-    if args.match:
-        m = args.match.lower()
-        tests = [t for t in tests if m in t[0].lower() or m in t[1].lower()]
+    tests = select_tests(args.match)
     results = [run_one(t, args.save_dir) for t in tests]
-    out = args.out or (None if args.match else OUT_FILE)
-    if out:
-        out.write_text(json.dumps({
-            "date": dt.date.today().isoformat(),
-            "profiles": PROFILES,
-            "solvers": list(SOLVERS),
-            "results": results,
-        }, indent=2) + "\n")
+    out = args.out or OUT_FILE
+    if args.match and not args.out:
+        results = merge_results(out, results)
+    out.write_text(json.dumps({
+        "date": dt.datetime.now(dt.timezone.utc).date().isoformat(),
+        "profiles": PROFILES,
+        "solvers": list(SOLVERS),
+        "results": results,
+    }, indent=2) + "\n")
 
 
 if __name__ == "__main__":

@@ -95,3 +95,43 @@ ICON = {
 }
 
 STATUS_ORDER = ["FULL_TEXT", "ABSTRACT_ONLY", "OVERFLOW", "BLOCKED", "ERROR"]
+
+CURL_COMMAND = 'curl -s -o /dev/null -w "%{{http_code}}" -L --max-time 20 -A "Mozilla/5.0" "{url}"'
+
+
+def select_tests(match, limit=None):
+    """TESTS whose provider, label, URL or description contains `match` (case ignored)."""
+    selected = TESTS
+    if match:
+        needle = match.lower()
+        selected = [t for t in selected if any(needle in field.lower() for field in t)]
+    if limit is not None:
+        selected = selected[:limit]
+    return selected
+
+
+def curl_http_code(url):
+    """HTTP code a naive `curl -A "Mozilla/5.0"` gets (the baseline column), None on failure."""
+    import subprocess
+
+    cmd = ["curl", "-s", "-o", "/dev/null", "-w", "%{http_code}", "-L",
+           "--max-time", "20", "-A", "Mozilla/5.0", url]
+    out = subprocess.run(cmd, capture_output=True, text=True, check=False).stdout.strip()
+    return int(out) if out.isdigit() and out != "000" else None
+
+
+def merge_results(path, results):
+    """Rows of the JSON at `path`, with each row of `results` replacing the row
+    of the same (provider, url_label), ordered as in TESTS. Lets a partial
+    (`--match`) run update a dataset instead of overwriting it."""
+    import json
+    from pathlib import Path
+
+    path = Path(path)
+    old = json.loads(path.read_text())["results"] if path.exists() else []
+    def key(r):
+        return (r["provider"], r["url_label"])
+
+    rows = {key(r): r for r in old} | {key(r): r for r in results}
+    order = {(t[0], t[1]): i for i, t in enumerate(TESTS)}
+    return sorted(rows.values(), key=lambda r: order.get(key(r), len(order)))

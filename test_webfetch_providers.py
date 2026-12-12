@@ -21,6 +21,7 @@ from pathlib import Path
 
 import anthropic
 
+import render_readme
 from paper_access_common import (
     CURL_COMMAND,
     ICON,
@@ -148,6 +149,7 @@ def main():
         "model": MODEL, "tool": "web_fetch_20260209", "results": results,
     }
     out.write_text(json.dumps(payload, indent=2, ensure_ascii=False) + "\n")
+    render_readme.main_update()
 
     print(f"\nWrote webfetch_preprint_status.json")
     counts = Counter(r["status"] for r in results)

@@ -12,6 +12,7 @@ from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
 
+import render_readme
 from paper_access_common import ICON, STATUS_ORDER, merge_results, select_tests
 
 OUT_DIR = Path(__file__).parent
@@ -184,6 +185,8 @@ def main() -> None:
         "results": results,
     }
     args.output.write_text(json.dumps(payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    if args.output == DEFAULT_OUTPUT:
+        render_readme.main_update()
 
     print(f"\nWrote {args.output}")
     counts = Counter(result["status"] for result in results)

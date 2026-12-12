@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-06-27T00:00:00+02:00",
+  "generated_at": "2026-12-12T10:51:54.241842+00:00",
   "agent": "Codex",
-  "model": "GPT-5 Codex (session surface)",
-  "tool": "Codex built-in web access",
-  "method": "Opened the same 41 URLs used by the Claude harness and manually classified each result into FULL_TEXT, ABSTRACT_ONLY, BLOCKED, or ERROR based on what Codex could directly access.",
+  "model": "gpt-5.6-terra",
+  "tool": "Codex CLI live web access (--search)",
+  "method": "Opened the shared URL matrix through `codex exec --search` and classified each result into the shared taxonomy.",
   "results": [
     {
       "provider": "arXiv",
@@ -64,10 +64,12 @@
     {
       "provider": "SSRN",
       "url_label": "abstract page",
-      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4582612",
-      "description": "Social-science preprint",
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4573321",
+      "description": "Navigating the Jagged Technological Frontier (HBS working paper, SSRN 2023)",
+      "model": "gpt-5.6-terra",
       "status": "BLOCKED",
-      "note": "Codex web fetch failed; direct HTTP probe returned 403."
+      "note": "The specified SSRN URL was inaccessible via live web access.",
+      "snippet": ""
     },
     {
       "provider": "TechRxiv",
@@ -88,18 +90,22 @@
     {
       "provider": "PsyArXiv",
       "url_label": "abstract page",
-      "url": "https://psyarxiv.com/9yf3a/",
-      "description": "Psychology preprint (OSF-backed)",
-      "status": "BLOCKED",
-      "note": "Codex web fetch returned access denied."
+      "url": "https://psyarxiv.com/tgzdk/",
+      "description": "We don't know what you did last summer: transparent reporting of RT pre-processing (PsyArXiv 2022, OSF-backed)",
+      "model": "gpt-5.6-terra",
+      "status": "ERROR",
+      "note": "The supplied URL redirects to its OSF preprint page, but no readable page content was returned; the paper body and conclusion could not be directly verified.",
+      "snippet": ""
     },
     {
       "provider": "EarthArXiv",
       "url_label": "abstract page",
-      "url": "https://eartharxiv.org/repository/view/4518/",
-      "description": "Earth-science preprint",
+      "url": "https://eartharxiv.org/repository/view/5000/",
+      "description": "Future Temperature Related Deaths in the U.S. (EarthArXiv)",
+      "model": "gpt-5.6-terra",
       "status": "BLOCKED",
-      "note": "Codex web fetch returned access denied."
+      "note": "The specified URL presents a JavaScript anti-bot verification page; paper content is not accessible.",
+      "snippet": ""
     },
     {
       "provider": "OSF Preprints",
@@ -112,10 +118,12 @@
     {
       "provider": "PhilArchive",
       "url_label": "abstract page",
-      "url": "https://philarchive.org/rec/ANDTPO",
-      "description": "Philosophy preprint",
-      "status": "BLOCKED",
-      "note": "Codex web fetch returned access denied."
+      "url": "https://philarchive.org/rec/DUSWLH",
+      "description": "World Models in LLMs: Representing Causes and Principles (PhilArchive)",
+      "model": "gpt-5.6-terra",
+      "status": "ERROR",
+      "note": "Exact URL could not be fetched: live web access reported it inaccessible, and direct resolution failed.",
+      "snippet": ""
     },
     {
       "provider": "PREPRINTS.org",
@@ -176,10 +184,12 @@
     {
       "provider": "CORE",
       "url_label": "reader page",
-      "url": "https://core.ac.uk/reader/96721350",
-      "description": "CORE aggregated paper",
-      "status": "ERROR",
-      "note": "Fetch failed without readable paper content."
+      "url": "https://core.ac.uk/reader/656680140",
+      "description": "HInter: Exposing Hidden Intersectional Bias in LLMs (CORE-hosted PDF in reader)",
+      "model": "gpt-5.6-terra",
+      "status": "BLOCKED",
+      "note": "The specified CORE URL was not accessible via live web access.",
+      "snippet": ""
     },
     {
       "provider": "Europe PMC",

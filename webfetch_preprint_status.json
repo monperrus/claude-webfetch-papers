@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-05-19T04:27:09.027257+00:00",
+  "generated_at": "2026-12-12T10:26:18.116993+00:00",
   "model": "claude-haiku-4-5-20251001",
   "tool": "web_fetch_20260209",
   "results": [
@@ -76,11 +76,11 @@
     {
       "provider": "SSRN",
       "url_label": "abstract page",
-      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4582612",
-      "description": "Social-science preprint",
-      "status": "ERROR",
-      "snippet": "I'll fetch that URL for you and check what content is accessible. ERROR",
-      "curl_command": "curl -s -o /dev/null -w \"%{http_code}\" -L --max-time 20 -A \"Mozilla/5.0\" \"https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4582612\"",
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4573321",
+      "description": "Navigating the Jagged Technological Frontier (HBS working paper, SSRN 2023)",
+      "status": "ABSTRACT_ONLY",
+      "snippet": "I'll fetch that URL for you and check what content is accessible. Based on the fetched content, the page loads with the abstract and metadata visible, but I cannot see the full body text of the academic paper. The page displays:\n\n- Title and author i",
+      "curl_command": "curl -s -o /dev/null -w \"%{http_code}\" -L --max-time 20 -A \"Mozilla/5.0\" \"https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4573321\"",
       "curl_http_code": 403
     },
     {
@@ -106,22 +106,22 @@
     {
       "provider": "PsyArXiv",
       "url_label": "abstract page",
-      "url": "https://psyarxiv.com/9yf3a/",
-      "description": "Psychology preprint (OSF-backed)",
+      "url": "https://psyarxiv.com/tgzdk/",
+      "description": "We don't know what you did last summer: transparent reporting of RT pre-processing (PsyArXiv 2022, OSF-backed)",
       "status": "ABSTRACT_ONLY",
-      "snippet": "I'll fetch that URL and check what content is accessible. The page appears to have loaded but only returned minimal metadata without the paper content. This indicates that while the domain is accessible, the full paper body text is not readable throu",
-      "curl_command": "curl -s -o /dev/null -w \"%{http_code}\" -L --max-time 20 -A \"Mozilla/5.0\" \"https://psyarxiv.com/9yf3a/\"",
+      "snippet": "I'll fetch that URL and check what content is accessible. The page loaded with metadata and abstract information, but the fetched content only shows the metadata, title, and abstract—not the full body text of the paper. While a PDF URL is available i",
+      "curl_command": "curl -s -o /dev/null -w \"%{http_code}\" -L --max-time 20 -A \"Mozilla/5.0\" \"https://psyarxiv.com/tgzdk/\"",
       "curl_http_code": 200
     },
     {
       "provider": "EarthArXiv",
       "url_label": "abstract page",
-      "url": "https://eartharxiv.org/repository/view/4518/",
-      "description": "Earth-science preprint",
-      "status": "ERROR",
-      "snippet": "I'll fetch the URL for you to check the content accessibility. ERROR",
-      "curl_command": "curl -s -o /dev/null -w \"%{http_code}\" -L --max-time 20 -A \"Mozilla/5.0\" \"https://eartharxiv.org/repository/view/4518/\"",
-      "curl_http_code": 404
+      "url": "https://eartharxiv.org/repository/view/5000/",
+      "description": "Future Temperature Related Deaths in the U.S. (EarthArXiv)",
+      "status": "ABSTRACT_ONLY",
+      "snippet": "I'll fetch that URL to check what content is accessible. The page loads and shows the abstract and metadata for the preprint, but I cannot see the full body text of the paper. The content displayed includes the title, abstract, authors, DOI, subjects",
+      "curl_command": "curl -s -o /dev/null -w \"%{http_code}\" -L --max-time 20 -A \"Mozilla/5.0\" \"https://eartharxiv.org/repository/view/5000/\"",
+      "curl_http_code": 200
     },
     {
       "provider": "OSF Preprints",
@@ -136,11 +136,11 @@
     {
       "provider": "PhilArchive",
       "url_label": "abstract page",
-      "url": "https://philarchive.org/rec/ANDTPO",
-      "description": "Philosophy preprint",
-      "status": "ERROR",
-      "snippet": "I'll fetch that URL for you to check the accessibility of the paper. ERROR",
-      "curl_command": "curl -s -o /dev/null -w \"%{http_code}\" -L --max-time 20 -A \"Mozilla/5.0\" \"https://philarchive.org/rec/ANDTPO\"",
+      "url": "https://philarchive.org/rec/DUSWLH",
+      "description": "World Models in LLMs: Representing Causes and Principles (PhilArchive)",
+      "status": "ABSTRACT_ONLY",
+      "snippet": "I'll fetch that URL to check if the full paper body is accessible. The page loads and I can see the title, abstract, and metadata, but the full body text of the paper is not accessible in the fetched content. Only the abstract and publication informa",
+      "curl_command": "curl -s -o /dev/null -w \"%{http_code}\" -L --max-time 20 -A \"Mozilla/5.0\" \"https://philarchive.org/rec/DUSWLH\"",
       "curl_http_code": 403
     },
     {
@@ -226,12 +226,12 @@
     {
       "provider": "CORE",
       "url_label": "reader page",
-      "url": "https://core.ac.uk/reader/96721350",
-      "description": "CORE aggregated paper",
+      "url": "https://core.ac.uk/reader/656680140",
+      "description": "HInter: Exposing Hidden Intersectional Bias in LLMs (CORE-hosted PDF in reader)",
       "status": "ERROR",
-      "snippet": "I'll fetch that URL for you to check the accessibility of the academic paper. ERROR",
-      "curl_command": "curl -s -o /dev/null -w \"%{http_code}\" -L --max-time 20 -A \"Mozilla/5.0\" \"https://core.ac.uk/reader/96721350\"",
-      "curl_http_code": 410
+      "snippet": "I'll fetch that URL to check if the full paper is accessible. ERROR",
+      "curl_command": "curl -s -o /dev/null -w \"%{http_code}\" -L --max-time 20 -A \"Mozilla/5.0\" \"https://core.ac.uk/reader/656680140\"",
+      "curl_http_code": 403
     },
     {
       "provider": "Europe PMC",

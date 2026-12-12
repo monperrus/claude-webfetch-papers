@@ -397,7 +397,7 @@
     {
       "provider": "SSRN",
       "url_label": "abstract page",
-      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4582612",
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4573321",
       "behind_cloudflare": true,
       "cf_challenge_for_cffi": true,
       "cffi": {
@@ -407,7 +407,7 @@
           "cf_ray": true,
           "cf_mitigated": "challenge",
           "content_type": "text/html; charset=UTF-8",
-          "length": 5750,
+          "length": 5751,
           "challenge_text": true,
           "title": "Just a moment..."
         },
@@ -417,7 +417,7 @@
           "cf_ray": true,
           "cf_mitigated": "challenge",
           "content_type": "text/html; charset=UTF-8",
-          "length": 5986,
+          "length": 5982,
           "challenge_text": true,
           "title": "Just a moment..."
         }
@@ -440,10 +440,10 @@
           "api_http_code": 200,
           "message": "Success",
           "http_code": 200,
-          "final_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4582612",
-          "title": "SSRN Electronic Library",
-          "length": 224319,
-          "text_chars": 3554,
+          "final_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4573321",
+          "title": "Navigating the Jagged Technological Frontier: Field Experimental Evidence of the Effects of Artificial Intelligence on K",
+          "length": 304973,
+          "text_chars": 12171,
           "challenge_text": false,
           "cf_clearance": true
         }
@@ -562,29 +562,29 @@
     {
       "provider": "PsyArXiv",
       "url_label": "abstract page",
-      "url": "https://psyarxiv.com/9yf3a/",
+      "url": "https://psyarxiv.com/tgzdk/",
       "behind_cloudflare": true,
       "cf_challenge_for_cffi": false,
       "cffi": {
         "firefox133": {
-          "http_code": 404,
+          "http_code": 200,
           "server": "cloudflare",
           "cf_ray": true,
           "cf_mitigated": null,
           "content_type": "text/html",
-          "length": 1994,
+          "length": 26593,
           "challenge_text": false,
-          "title": "PsyArXiv"
+          "title": "PsyArXiv \u00b7 We don\u2019t know what you did last summer. On the importance of transparent reporting of reaction time data pre-"
         },
         "chrome131": {
-          "http_code": 404,
+          "http_code": 200,
           "server": "cloudflare",
           "cf_ray": true,
           "cf_mitigated": null,
           "content_type": "text/html",
-          "length": 1994,
+          "length": 26593,
           "challenge_text": false,
-          "title": "PsyArXiv"
+          "title": "PsyArXiv \u00b7 We don\u2019t know what you did last summer. On the importance of transparent reporting of reaction time data pre-"
         }
       },
       "solvers": {
@@ -593,10 +593,10 @@
           "api_http_code": 200,
           "message": "Challenge not detected!",
           "http_code": 200,
-          "final_url": "https://www.psyarxiv.org/preprint/9yf3a",
-          "title": "PsyArXiv",
-          "length": 28339,
-          "text_chars": 494,
+          "final_url": "https://www.psyarxiv.org/preprint/tgzdk/v1",
+          "title": "PsyArXiv \u00b7 We don\u2019t know what you did last summer. On the importance of transparent reporting of reaction time data pre-",
+          "length": 91683,
+          "text_chars": 4982,
           "challenge_text": false,
           "cf_clearance": false
         },
@@ -605,10 +605,10 @@
           "api_http_code": 200,
           "message": "Success",
           "http_code": 200,
-          "final_url": "https://www.psyarxiv.org/preprint/9yf3a",
-          "title": "PsyArXiv \u00b7 Preprint not found",
-          "length": 29037,
-          "text_chars": 581,
+          "final_url": "https://www.psyarxiv.org/preprint/tgzdk/v1",
+          "title": "PsyArXiv \u00b7 We don\u2019t know what you did last summer. On the importance of transparent reporting of reaction time data pre-",
+          "length": 92374,
+          "text_chars": 4990,
           "challenge_text": false,
           "cf_clearance": false
         }
@@ -617,29 +617,29 @@
     {
       "provider": "EarthArXiv",
       "url_label": "abstract page",
-      "url": "https://eartharxiv.org/repository/view/4518/",
+      "url": "https://eartharxiv.org/repository/view/5000/",
       "behind_cloudflare": false,
       "cf_challenge_for_cffi": false,
       "cffi": {
         "firefox133": {
-          "http_code": 404,
+          "http_code": 200,
           "server": "Apache/2.4.71 (Amazon Linux) OpenSSL/3.5.8 mod_wsgi/5.0.2 Python/3.11",
           "cf_ray": false,
           "cf_mitigated": null,
           "content_type": "text/html; charset=utf-8",
-          "length": 5603,
+          "length": 16542,
           "challenge_text": false,
-          "title": "EarthArXiv"
+          "title": "Future Temperature Related Deaths in the U.S.: The Impact of Climate Change, Demographics, and Adaptation"
         },
         "chrome131": {
-          "http_code": 404,
+          "http_code": 200,
           "server": "Apache/2.4.71 (Amazon Linux) OpenSSL/3.5.8 mod_wsgi/5.0.2 Python/3.11",
           "cf_ray": false,
           "cf_mitigated": null,
           "content_type": "text/html; charset=utf-8",
-          "length": 5603,
+          "length": 16542,
           "challenge_text": false,
-          "title": "EarthArXiv"
+          "title": "Future Temperature Related Deaths in the U.S.: The Impact of Climate Change, Demographics, and Adaptation"
         }
       },
       "solvers": {
@@ -648,10 +648,10 @@
           "api_http_code": 200,
           "message": "Challenge not detected!",
           "http_code": 200,
-          "final_url": "https://eartharxiv.org/repository/view/4518/",
-          "title": "EarthArXiv",
-          "length": 5844,
-          "text_chars": 368,
+          "final_url": "https://eartharxiv.org/repository/view/5000/",
+          "title": "Future Temperature Related Deaths in the U.S.: The Impact of Climate Change, Demographics, and Adaptation",
+          "length": 17636,
+          "text_chars": 3443,
           "challenge_text": false,
           "cf_clearance": false
         },
@@ -660,10 +660,10 @@
           "api_http_code": 200,
           "message": "Success",
           "http_code": 200,
-          "final_url": "https://eartharxiv.org/repository/view/4518/",
-          "title": "EarthArXiv",
-          "length": 5836,
-          "text_chars": 368,
+          "final_url": "https://eartharxiv.org/repository/view/5000/",
+          "title": "Future Temperature Related Deaths in the U.S.: The Impact of Climate Change, Demographics, and Adaptation",
+          "length": 17628,
+          "text_chars": 3443,
           "challenge_text": false,
           "cf_clearance": false
         }
@@ -727,7 +727,7 @@
     {
       "provider": "PhilArchive",
       "url_label": "abstract page",
-      "url": "https://philarchive.org/rec/ANDTPO",
+      "url": "https://philarchive.org/rec/DUSWLH",
       "behind_cloudflare": true,
       "cf_challenge_for_cffi": true,
       "cffi": {
@@ -747,7 +747,7 @@
           "cf_ray": true,
           "cf_mitigated": "challenge",
           "content_type": "text/html; charset=UTF-8",
-          "length": 5882,
+          "length": 5879,
           "challenge_text": true,
           "title": "Just a moment..."
         }
@@ -770,10 +770,10 @@
           "api_http_code": 200,
           "message": "Success",
           "http_code": 200,
-          "final_url": "https://philarchive.org/rec/ANDTPO",
-          "title": "Not found - PhilArchive",
-          "length": 31233,
-          "text_chars": 3875,
+          "final_url": "https://philarchive.org/rec/DUSWLH",
+          "title": "Eliot Du Sordet, World Models in LLMs: Representing Causes and Principles - PhilArchive",
+          "length": 538112,
+          "text_chars": 5431,
           "challenge_text": false,
           "cf_clearance": true
         }
@@ -1222,7 +1222,7 @@
     {
       "provider": "CORE",
       "url_label": "reader page",
-      "url": "https://core.ac.uk/reader/96721350",
+      "url": "https://core.ac.uk/reader/656680140",
       "behind_cloudflare": true,
       "cf_challenge_for_cffi": true,
       "cffi": {
@@ -1232,7 +1232,7 @@
           "cf_ray": true,
           "cf_mitigated": "challenge",
           "content_type": "text/html; charset=UTF-8",
-          "length": 5614,
+          "length": 5620,
           "challenge_text": true,
           "title": "Just a moment..."
         },
@@ -1242,7 +1242,7 @@
           "cf_ray": true,
           "cf_mitigated": "challenge",
           "content_type": "text/html; charset=UTF-8",
-          "length": 5839,
+          "length": 5846,
           "challenge_text": true,
           "title": "Just a moment..."
         }
@@ -1265,10 +1265,10 @@
           "api_http_code": 200,
           "message": "Success",
           "http_code": 200,
-          "final_url": "https://core.ac.uk/reader/96721350",
-          "title": "CORE Reader",
-          "length": 35876,
-          "text_chars": 45,
+          "final_url": "https://core.ac.uk/reader/656680140",
+          "title": "HInter: Exposing Hidden Intersectional Bias in Large Language Models - CORE Reader",
+          "length": 168742,
+          "text_chars": 131,
           "challenge_text": false,
           "cf_clearance": true
         }

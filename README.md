@@ -46,13 +46,13 @@ Status codes:
 | bioRxiv | HTML full text | ❌ `ERROR` | 🚫 `BLOCKED` |
 | bioRxiv | PDF | ❌ `ERROR` | 🚫 `BLOCKED` |
 | medRxiv | HTML full text | ❌ `ERROR` | 🚫 `BLOCKED` |
-| SSRN | abstract page | ❌ `ERROR` | 🚫 `BLOCKED` |
+| SSRN | abstract page | ⚠️ `ABSTRACT_ONLY` | 🚫 `BLOCKED` |
 | TechRxiv | abstract page | ❌ `ERROR` | 🚫 `BLOCKED` |
 | ChemRxiv | abstract page | ❌ `ERROR` | 🚫 `BLOCKED` |
-| PsyArXiv | abstract page | ⚠️ `ABSTRACT_ONLY` | 🚫 `BLOCKED` |
-| EarthArXiv | abstract page | ❌ `ERROR` | 🚫 `BLOCKED` |
+| PsyArXiv | abstract page | ⚠️ `ABSTRACT_ONLY` | ❌ `ERROR` |
+| EarthArXiv | abstract page | ⚠️ `ABSTRACT_ONLY` | 🚫 `BLOCKED` |
 | OSF Preprints | abstract page | ❌ `ERROR` | 🚫 `BLOCKED` |
-| PhilArchive | abstract page | ❌ `ERROR` | 🚫 `BLOCKED` |
+| PhilArchive | abstract page | ⚠️ `ABSTRACT_ONLY` | ❌ `ERROR` |
 | PREPRINTS.org | abstract page | ⚠️ `ABSTRACT_ONLY` | ⚠️ `ABSTRACT_ONLY` |
 | Internet Archive | PDF direct | ✅ `FULL_TEXT` | ❌ `ERROR` |
 | Zenodo | record page | 📦 `OVERFLOW` | ⚠️ `ABSTRACT_ONLY` |
@@ -60,7 +60,7 @@ Status codes:
 | HAL | record page | 🚫 `BLOCKED` | 🚫 `BLOCKED` |
 | HAL | PDF direct | 🚫 `BLOCKED` | 🚫 `BLOCKED` |
 | DIVA Portal | PDF direct | 🚫 `BLOCKED` | ✅ `FULL_TEXT` |
-| CORE | reader page | ❌ `ERROR` | ❌ `ERROR` |
+| CORE | reader page | ❌ `ERROR` | 🚫 `BLOCKED` |
 | Europe PMC | article page | ❌ `ERROR` | ❌ `ERROR` |
 | PubMed Central | article page | ✅ `FULL_TEXT` | ✅ `FULL_TEXT` |
 | PLOS ONE | article page | ✅ `FULL_TEXT` | ✅ `FULL_TEXT` |
@@ -84,8 +84,15 @@ Status codes:
 
 | Agent | FULL_TEXT | ABSTRACT_ONLY | OVERFLOW | BLOCKED | ERROR | Total |
 |------|----------:|--------------:|---------:|--------:|------:|------:|
-| Claude | 8 | 7 | 1 | 3 | 22 | 41 |
-| Codex | 11 | 7 | 0 | 17 | 6 | 41 |
+| Claude | 8 | 10 | 1 | 3 | 19 | 41 |
+| Codex | 11 | 6 | 0 | 16 | 7 | 40 |
+
+The SSRN, PsyArXiv, EarthArXiv, PhilArchive and CORE rows were re-run on
+2026-12-12 on new papers, because the earlier test URLs had become dead
+(removed, not found, 404). All other rows are from the original runs. The 5
+new Codex rows ran with `gpt-5.6-terra`: `gpt-5.5`, used for the rest,
+is no longer accepted with a ChatGPT login. Each row records its own `model`.
+The Codex dataset has no row for the second Zenodo record, hence 40.
 
 Interpretation:
 
@@ -110,18 +117,16 @@ Stats script: [`curl_http_stats.py`](curl_http_stats.py) — reads `webfetch_pre
 |----------:|-----:|----------:|--------------:|---------:|--------:|------:|
 | 200 | 23 | 8 | 5 | 0 | 3 | 7 |
 | 202 | 3 | 0 | 1 | 0 | 0 | 2 |
-| 403 | 12 | 0 | 2 | 1 | 0 | 9 |
-| 404 | 1 | 0 | 0 | 0 | 0 | 1 |
+| 403 | 13 | 0 | 4 | 1 | 0 | 8 |
 | 406 | 1 | 0 | 0 | 0 | 0 | 1 |
-| 410 | 1 | 0 | 0 | 0 | 0 | 1 |
 | 418 | 1 | 0 | 0 | 0 | 0 | 1 |
 
 Key observations:
 
 - **HTTP 200 does not guarantee agent readability.** 10 of 23 HTTP-200 URLs still produced `ERROR` or `BLOCKED` for Claude — bioRxiv, OSF, HAL, DIVA, Europe PMC, F1000Research, and OpenReview all serve 200 to curl yet block or break the agent fetch (JS-only rendering, session checks, or CDN-level fingerprinting).
-- **HTTP 403 does not always stop the agent.** 3 of 12 HTTP-403 URLs still yielded content: Zenodo (both records, `ABSTRACT_ONLY` and `OVERFLOW`) and PREPRINTS.org (`ABSTRACT_ONLY`). The agent's fetch tool apparently uses different headers or routing that bypasses the curl-level block.
+- **HTTP 403 does not always stop the agent.** 5 of 13 HTTP-403 URLs still yielded content: Zenodo (both records, `ABSTRACT_ONLY` and `OVERFLOW`), PREPRINTS.org, SSRN and PhilArchive (`ABSTRACT_ONLY`). SSRN and PhilArchive serve a Cloudflare challenge even to curl_cffi, yet Claude's fetcher gets the abstract page. The agent's fetch tool apparently uses different headers or routing that bypasses the curl-level block.
 - **HTTP 418** (I'm a teapot) from the IEEE stamp PDF endpoint is a deliberate bot-deflection signal.
-- **HTTP 406** from eLife and **HTTP 410** from CORE reader indicate content-negotiation failure and a removed page, respectively.
+- **HTTP 406** from eLife indicates a content-negotiation failure.
 
 ### Is `curl_cffi` a workaround for the 403s?
 
@@ -167,8 +172,11 @@ ChemRxiv, PhilArchive, CORE, ACM DL abstract and PDF, ResearchGate. We ran
 - **No PDF bytes**: both return the browser's PDF viewer, not the file.
 - **Not a superset of curl_cffi**: medRxiv blocks both headless browsers but
   serves curl_cffi.
-- SSRN, PhilArchive and CORE pass the challenge, but the page behind it is
-  "removed", "not found", or a 404: those test fixtures are dead.
+- SSRN, PhilArchive and CORE were measured first on dead fixtures (the
+  page behind the challenge was "removed", "not found", or a 404). They were
+  replaced by live papers and re-measured: Byparr passes all three 4/4,
+  FlareSolverr 0/4. CORE's reader page loads, but its PDF text arrived in
+  only 1 of 4 runs.
 
 ## Contacted Platforms
 
@@ -208,6 +216,7 @@ Run:
 
 ```bash
 python3 test_webfetch_providers.py
+python3 test_webfetch_providers.py --match ssrn   # re-run matching rows, keep the others
 ```
 
 ## Reproducing The Codex Dataset
@@ -232,6 +241,8 @@ Useful partial reruns:
 python3 test_codex_web_access.py --match arxiv --limit 3
 python3 test_codex_web_access.py --match openreview
 ```
+
+With `--match` or `--limit`, the rows run replace the same rows in the output, and the others are kept.
 
 Notes:
 

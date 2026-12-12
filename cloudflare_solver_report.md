@@ -41,11 +41,11 @@ passes), and F1000Research. Zenodo is not Cloudflare: its nginx serves a
 | URL | FlareSolverr | Byparr | page behind the challenge |
 |---|---|---|---|
 | bioRxiv HTML | 0/4 (timeout) | **4/4** | full text (59k chars) |
-| SSRN | 1/4 | **4/4** | "removed from SSRN": dead fixture |
+| SSRN | 0/4 (1/4 on the dead fixture) | **4/4** | abstract page (new fixture 4573321) |
 | TechRxiv | 1/4 | **3/4** | abstract page |
 | ChemRxiv | 1/4 | 0/4 (timeout) | abstract page |
-| PhilArchive | 0/4 | **4/4** | "Not found": dead fixture |
-| CORE reader | 0/4 | **4/4** | 404: dead fixture |
+| PhilArchive | 0/4 | **4/4** | record page (new fixture DUSWLH) |
+| CORE reader | 0/4 | **4/4** | reader page (new fixture 656680140); PDF text in 1/4 runs only |
 | ACM DL abstract | **4/4** | 1/4 | abstract page |
 | ACM DL PDF | 0/4 (159-byte `<embed>`) | 4/4, partial | pdf.js viewer HTML: only the rendered pages' text (8–15k chars of a 16-page paper) |
 | ResearchGate | 0/4 | 0/4 | still the `researchgate.net` block page (2.8 kB), even with a `cf_clearance` cookie |
@@ -69,10 +69,13 @@ Other observations:
 ## Findings
 
 - **Together, the two solvers get past 8 of the 9 challenged URLs at least once.**
-  ResearchGate is the only URL neither ever passed. Only 3 of the 8 lead to
-  real paper content behind the challenge (bioRxiv, TechRxiv, ChemRxiv), plus
-  the ACM DL abstract and a partial ACM PDF. The other 3 (SSRN, PhilArchive,
-  CORE) are dead test fixtures.
+  ResearchGate is the only URL neither ever passed.
+- The first measurement of SSRN, PhilArchive and CORE hit dead fixtures:
+  the challenge was passed, but the page behind it was "removed", "not
+  found", or a 404. These fixtures, and the dead PsyArXiv and EarthArXiv ones,
+  were replaced by live papers and the 5 rows re-measured (4 runs each); the
+  table shows the new fixtures. PsyArXiv is behind Cloudflare but not
+  challenged; EarthArXiv is not behind Cloudflare.
 - **Byparr is the stronger solver today** (bioRxiv, TechRxiv, SSRN-class
   pages pass reliably). FlareSolverr mostly times out on Turnstile challenges
   but is the better one on ACM DL and Europe PMC. Neither is reliable alone.

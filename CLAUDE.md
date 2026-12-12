@@ -7,4 +7,6 @@
 - A URL label in `paper_access_common.TESTS` says what the page holds: `abstract page…` (only
   metadata and abstract by design, so `ABSTRACT_ONLY` is the complete result, shown ✅),
   `full-text page|HTML|reader`, or a `PDF…` label. Never use an ambiguous label such as "article page".
-- The matrix holds only scholarly paper hosts, each URL pointing to a real paper.
+- The matrix holds only scholarly paper hosts, each URL pointing to a real paper. Every provider has at
+  least one full-text URL (PDF and/or HTML); `pytest tests` enforces it, with the documented exceptions in
+  `tests/test_matrix.py` `FULL_TEXT_GAPS`.

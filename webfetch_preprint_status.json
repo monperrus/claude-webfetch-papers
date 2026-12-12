@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T10:26:18.116993+00:00",
+  "generated_at": "2026-12-12T11:29:12.886606+00:00",
   "model": "claude-haiku-4-5-20251001",
   "tool": "web_fetch_20260209",
   "results": [
@@ -84,6 +84,16 @@
       "curl_http_code": 403
     },
     {
+      "provider": "SSRN",
+      "url_label": "PDF",
+      "url": "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=4573321&mirid=1",
+      "description": "Same paper - SSRN download link (a fresh session is redirected to the abstract page)",
+      "status": "ABSTRACT_ONLY",
+      "snippet": "I'll fetch that URL to check the accessibility of the full paper body. The page loads but shows only the abstract, metadata, author information, and citation details. The full body text of the academic paper is **not accessible** in the fetched conte",
+      "curl_command": "curl -s -o /dev/null -w \"%{http_code}\" -L --max-time 20 -A \"Mozilla/5.0\" \"https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=4573321&mirid=1\"",
+      "curl_http_code": 403
+    },
+    {
       "provider": "TechRxiv",
       "url_label": "abstract page",
       "url": "https://www.techrxiv.org/users/992754/articles/1371968-dual-processor-architectural-approaches-to-distributed-processing-in-embedded-robotics",
@@ -91,6 +101,16 @@
       "status": "ERROR",
       "snippet": "I'll fetch that URL for you to check what content is accessible. ERROR",
       "curl_command": "curl -s -o /dev/null -w \"%{http_code}\" -L --max-time 20 -A \"Mozilla/5.0\" \"https://www.techrxiv.org/users/992754/articles/1371968-dual-processor-architectural-approaches-to-distributed-processing-in-embedded-robotics\"",
+      "curl_http_code": 403
+    },
+    {
+      "provider": "TechRxiv",
+      "url_label": "PDF",
+      "url": "https://www.techrxiv.org/doi/pdf/10.36227/techrxiv.176650290.00170058/v1",
+      "description": "Same preprint - PDF",
+      "status": "ERROR",
+      "snippet": "I'll fetch that URL for you to check if the full paper is accessible. ERROR",
+      "curl_command": "curl -s -o /dev/null -w \"%{http_code}\" -L --max-time 20 -A \"Mozilla/5.0\" \"https://www.techrxiv.org/doi/pdf/10.36227/techrxiv.176650290.00170058/v1\"",
       "curl_http_code": 403
     },
     {
@@ -104,6 +124,16 @@
       "curl_http_code": 403
     },
     {
+      "provider": "ChemRxiv",
+      "url_label": "PDF",
+      "url": "https://chemrxiv.org/doi/pdf/10.26434/chemrxiv-2024-w953h-v2",
+      "description": "Same preprint - PDF",
+      "status": "ERROR",
+      "snippet": "I'll fetch that URL and check the accessibility of the full paper text. ERROR",
+      "curl_command": "curl -s -o /dev/null -w \"%{http_code}\" -L --max-time 20 -A \"Mozilla/5.0\" \"https://chemrxiv.org/doi/pdf/10.26434/chemrxiv-2024-w953h-v2\"",
+      "curl_http_code": 403
+    },
+    {
       "provider": "PsyArXiv",
       "url_label": "abstract page",
       "url": "https://psyarxiv.com/tgzdk/",
@@ -111,6 +141,16 @@
       "status": "ABSTRACT_ONLY",
       "snippet": "I'll fetch that URL and check what content is accessible. The page loaded with metadata and abstract information, but the fetched content only shows the metadata, title, and abstract—not the full body text of the paper. While a PDF URL is available i",
       "curl_command": "curl -s -o /dev/null -w \"%{http_code}\" -L --max-time 20 -A \"Mozilla/5.0\" \"https://psyarxiv.com/tgzdk/\"",
+      "curl_http_code": 200
+    },
+    {
+      "provider": "PsyArXiv",
+      "url_label": "PDF",
+      "url": "https://osf.io/download/tgzdk/",
+      "description": "Same preprint - PDF (OSF download)",
+      "status": "BLOCKED",
+      "snippet": "I'll fetch that URL for you and determine what content is accessible. BLOCKED",
+      "curl_command": "curl -s -o /dev/null -w \"%{http_code}\" -L --max-time 20 -A \"Mozilla/5.0\" \"https://osf.io/download/tgzdk/\"",
       "curl_http_code": 200
     },
     {
@@ -124,13 +164,33 @@
       "curl_http_code": 200
     },
     {
+      "provider": "EarthArXiv",
+      "url_label": "PDF",
+      "url": "https://eartharxiv.org/repository/object/5000/download/9912/",
+      "description": "Same preprint - PDF",
+      "status": "FULL_TEXT",
+      "snippet": "I'll fetch the URL for you and check if the full paper body is accessible. The full paper body is accessible. Here is the first sentence of the conclusion verbatim:\n\n\"In this paper, we use mortality and temperature data obtained between 1987 and 2000 to develop a temperature-mortality relationship for 106 cities in the U.S. covering about 65% of th",
+      "curl_command": "curl -s -o /dev/null -w \"%{http_code}\" -L --max-time 20 -A \"Mozilla/5.0\" \"https://eartharxiv.org/repository/object/5000/download/9912/\"",
+      "curl_http_code": 200
+    },
+    {
       "provider": "OSF Preprints",
       "url_label": "abstract page",
-      "url": "https://osf.io/preprints/socarxiv/s7gyu",
-      "description": "Social-science preprint",
-      "status": "ERROR",
-      "snippet": "The page loaded but only returned minimal metadata without the actual paper content. Based on the response, the full paper body text is not accessible from this fetch - only the OSF page framework is visible without the paper's abstract or body conte",
-      "curl_command": "curl -s -o /dev/null -w \"%{http_code}\" -L --max-time 20 -A \"Mozilla/5.0\" \"https://osf.io/preprints/socarxiv/s7gyu\"",
+      "url": "https://osf.io/preprints/socarxiv/hcnfg",
+      "description": "Equivalent approaches to unobserved heterogeneity in cross-lagged panel models (SocArXiv 2020)",
+      "status": "ABSTRACT_ONLY",
+      "snippet": "I'll fetch that URL for you to check if the full paper body is accessible. The page appears to load but only returns minimal metadata without the actual paper content. Let me try to access the PDF directly if available on that preprint server.\n\nBased",
+      "curl_command": "curl -s -o /dev/null -w \"%{http_code}\" -L --max-time 20 -A \"Mozilla/5.0\" \"https://osf.io/preprints/socarxiv/hcnfg\"",
+      "curl_http_code": 200
+    },
+    {
+      "provider": "OSF Preprints",
+      "url_label": "PDF",
+      "url": "https://osf.io/download/hcnfg/",
+      "description": "Same preprint - PDF (OSF download)",
+      "status": "BLOCKED",
+      "snippet": "I'll fetch that URL for you and check what content is accessible. BLOCKED",
+      "curl_command": "curl -s -o /dev/null -w \"%{http_code}\" -L --max-time 20 -A \"Mozilla/5.0\" \"https://osf.io/download/hcnfg/\"",
       "curl_http_code": 200
     },
     {
@@ -144,6 +204,16 @@
       "curl_http_code": 403
     },
     {
+      "provider": "PhilArchive",
+      "url_label": "PDF",
+      "url": "https://philarchive.org/archive/DUSWLH",
+      "description": "Same paper - PhilArchive PDF",
+      "status": "ERROR",
+      "snippet": "ERROR",
+      "curl_command": "curl -s -o /dev/null -w \"%{http_code}\" -L --max-time 20 -A \"Mozilla/5.0\" \"https://philarchive.org/archive/DUSWLH\"",
+      "curl_http_code": 403
+    },
+    {
       "provider": "PREPRINTS.org",
       "url_label": "abstract page",
       "url": "https://www.preprints.org/manuscript/202001.0009/v1",
@@ -152,6 +222,16 @@
       "snippet": "I'll fetch that URL for you. Based on the fetched content, the page displays only the abstract and metadata of the paper. The full body text of the academic paper (introduction, methods, results, discussion, and conclusion sections) is not accessible",
       "curl_command": "curl -s -o /dev/null -w \"%{http_code}\" -L --max-time 20 -A \"Mozilla/5.0\" \"https://www.preprints.org/manuscript/202001.0009/v1\"",
       "curl_http_code": 403
+    },
+    {
+      "provider": "PREPRINTS.org",
+      "url_label": "PDF",
+      "url": "https://www.preprints.org/frontend/manuscript/c739e254736f5f604c2a4686fca1fe46/download_pub",
+      "description": "Same preprint - PDF",
+      "status": "FULL_TEXT",
+      "snippet": "I'll fetch that URL for you and check what content is accessible. The full body text of the academic paper is accessible. I found the conclusion section and can provide the first sentence.\n\nHere is the first sentence of the conclusion verbatim:\n\n\"Inhibition of PDGFs/PDGFRs might be a promising therapy to suppress pathological angiogenesis.\"",
+      "curl_command": "curl -s -o /dev/null -w \"%{http_code}\" -L --max-time 20 -A \"Mozilla/5.0\" \"https://www.preprints.org/frontend/manuscript/c739e254736f5f604c2a4686fca1fe46/download_pub\"",
+      "curl_http_code": 200
     },
     {
       "provider": "Internet Archive",
@@ -175,12 +255,32 @@
     },
     {
       "provider": "Zenodo",
+      "url_label": "PDF",
+      "url": "https://zenodo.org/records/8355191/files/2023_masa_Noser.pdf?download=1",
+      "description": "First Zenodo record - PDF file",
+      "status": "ERROR",
+      "snippet": "I'll fetch that URL for you and check the accessibility of the paper. ERROR",
+      "curl_command": "curl -s -o /dev/null -w \"%{http_code}\" -L --max-time 20 -A \"Mozilla/5.0\" \"https://zenodo.org/records/8355191/files/2023_masa_Noser.pdf?download=1\"",
+      "curl_http_code": 403
+    },
+    {
+      "provider": "Zenodo",
       "url_label": "abstract page 2",
       "url": "https://zenodo.org/records/20738982",
       "description": "Registry, Compiler, and Cloud Memory preprint — second Zenodo record",
       "status": "ABSTRACT_ONLY",
       "snippet": "The webpage displays the Zenodo record page with the abstract, metadata, and file information for the preprint \"Registry, Compiler, and Cloud Memory: Toward a New Generation of Agent Architecture Centered on an Agent Operating System.\" While a PDF file is listed (1.5 MB), the actual full paper body text is not rendered on this page—only the abstract, keywords, and bibliographic details are visible.",
       "curl_command": "curl -s -o /dev/null -w \"%{http_code}\" -L --max-time 20 -A \"Mozilla/5.0\" \"https://zenodo.org/records/20738982\"",
+      "curl_http_code": 403
+    },
+    {
+      "provider": "Zenodo",
+      "url_label": "PDF 2",
+      "url": "https://zenodo.org/records/20738982/files/Registry_Compiler_and_Cloud_Memory_Toward_a_Next-Generation_Agent_Architecture_Centered_on_an_Agent_Operating_System.pdf?download=1",
+      "description": "Second Zenodo record - PDF file",
+      "status": "ERROR",
+      "snippet": "I'll fetch that PDF for you. ERROR\n\nThe PDF file is too large to be fetched with this tool. I encountered a parsing error due to the document exceeding the maximum size limit.",
+      "curl_command": "curl -s -o /dev/null -w \"%{http_code}\" -L --max-time 20 -A \"Mozilla/5.0\" \"https://zenodo.org/records/20738982/files/Registry_Compiler_and_Cloud_Memory_Toward_a_Next-Generation_Agent_Architecture_Centered_on_an_Agent_Operating_System.pdf?download=1\"",
       "curl_http_code": 403
     },
     {
@@ -242,6 +342,16 @@
       "snippet": "I'll fetch that URL for you to check what content is accessible. The page requires JavaScript to function properly. The fetched content only shows the navigation menu and a message indicating that JavaScript is required. I cannot access the actual ar",
       "curl_command": "curl -s -o /dev/null -w \"%{http_code}\" -L --max-time 20 -A \"Mozilla/5.0\" \"https://europepmc.org/article/PPR/PPR155699\"",
       "curl_http_code": 200
+    },
+    {
+      "provider": "Europe PMC",
+      "url_label": "full-text page",
+      "url": "https://europepmc.org/article/PMC/PMC7386622",
+      "description": "Europe PMC full-text view of the PubMed Central article",
+      "status": "ERROR",
+      "snippet": "I'll fetch that URL for you to check the accessibility of the full paper. The page indicates that Europe PMC requires JavaScript to function. The fetched content only shows the navigation structure and a message stating \"Europe PMC requires Javascrip",
+      "curl_command": "curl -s -o /dev/null -w \"%{http_code}\" -L --max-time 20 -A \"Mozilla/5.0\" \"https://europepmc.org/article/PMC/PMC7386622\"",
+      "curl_http_code": 403
     },
     {
       "provider": "PubMed Central",
@@ -392,6 +502,16 @@
       "snippet": "I'll fetch that URL to check what content is accessible. ABSTRACT_ONLY\n\nThe page loads and displays metadata about the \"Attention is All you Need\" paper, including the abstract (TLDR), authors, publication details, figures, tables, citations, and ref",
       "curl_command": "curl -s -o /dev/null -w \"%{http_code}\" -L --max-time 20 -A \"Mozilla/5.0\" \"https://www.semanticscholar.org/paper/Attention-is-All-you-Need-Vaswani-Shazeer/204e3073870fae3d05bcbc2f6a8e263d9b72e776\"",
       "curl_http_code": 202
+    },
+    {
+      "provider": "Semantic Scholar",
+      "url_label": "full-text reader",
+      "url": "https://www.semanticscholar.org/reader/204e3073870fae3d05bcbc2f6a8e263d9b72e776",
+      "description": "Attention paper - Semantic Scholar Reader (PDF rendered in a JS app)",
+      "status": "BLOCKED",
+      "snippet": "I'll fetch that URL for you to check if the full body text is accessible. BLOCKED",
+      "curl_command": "curl -s -o /dev/null -w \"%{http_code}\" -L --max-time 20 -A \"Mozilla/5.0\" \"https://www.semanticscholar.org/reader/204e3073870fae3d05bcbc2f6a8e263d9b72e776\"",
+      "curl_http_code": 200
     },
     {
       "provider": "ResearchGate",

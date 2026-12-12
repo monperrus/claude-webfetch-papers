@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T10:51:54.241842+00:00",
+  "generated_at": "2026-12-12T11:32:24.430673+00:00",
   "agent": "Codex",
   "model": "gpt-5.6-terra",
   "tool": "Codex CLI live web access (--search)",
@@ -72,12 +72,32 @@
       "snippet": ""
     },
     {
+      "provider": "SSRN",
+      "url_label": "PDF",
+      "url": "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=4573321&mirid=1",
+      "description": "Same paper - SSRN download link (a fresh session is redirected to the abstract page)",
+      "model": "gpt-5.6-terra",
+      "status": "ERROR",
+      "note": "The exact SSRN Delivery URL was not accessible through live web access, so the paper body could not be verified.",
+      "snippet": ""
+    },
+    {
       "provider": "TechRxiv",
       "url_label": "abstract page",
       "url": "https://www.techrxiv.org/users/992754/articles/1371968-dual-processor-architectural-approaches-to-distributed-processing-in-embedded-robotics",
       "description": "Dual-Processor Architectural Approaches to Distributed Processing in Embedded Robotics (TechRxiv, 2025)",
       "status": "BLOCKED",
       "note": "Codex web fetch failed; direct HTTP probe returned 403."
+    },
+    {
+      "provider": "TechRxiv",
+      "url_label": "PDF",
+      "url": "https://www.techrxiv.org/doi/pdf/10.36227/techrxiv.176650290.00170058/v1",
+      "description": "Same preprint - PDF",
+      "model": "gpt-5.6-terra",
+      "status": "ERROR",
+      "note": "The exact URL was not accessible via live web fetch, so the paper body and conclusion could not be verified.",
+      "snippet": ""
     },
     {
       "provider": "ChemRxiv",
@@ -88,6 +108,16 @@
       "note": "Codex web fetch failed; direct HTTP probe returned 403."
     },
     {
+      "provider": "ChemRxiv",
+      "url_label": "PDF",
+      "url": "https://chemrxiv.org/doi/pdf/10.26434/chemrxiv-2024-w953h-v2",
+      "description": "Same preprint - PDF",
+      "model": "gpt-5.6-terra",
+      "status": "ERROR",
+      "note": "The supplied URL was not accessible via live web fetch.",
+      "snippet": ""
+    },
+    {
       "provider": "PsyArXiv",
       "url_label": "abstract page",
       "url": "https://psyarxiv.com/tgzdk/",
@@ -95,6 +125,16 @@
       "model": "gpt-5.6-terra",
       "status": "ERROR",
       "note": "The supplied URL redirects to its OSF preprint page, but no readable page content was returned; the paper body and conclusion could not be directly verified.",
+      "snippet": ""
+    },
+    {
+      "provider": "PsyArXiv",
+      "url_label": "PDF",
+      "url": "https://osf.io/download/tgzdk/",
+      "description": "Same preprint - PDF (OSF download)",
+      "model": "gpt-5.6-terra",
+      "status": "ERROR",
+      "note": "The supplied OSF URL could not be fetched by live web access.",
       "snippet": ""
     },
     {
@@ -108,12 +148,34 @@
       "snippet": ""
     },
     {
+      "provider": "EarthArXiv",
+      "url_label": "PDF",
+      "url": "https://eartharxiv.org/repository/object/5000/download/9912/",
+      "description": "Same preprint - PDF",
+      "model": "gpt-5.6-terra",
+      "status": "BLOCKED",
+      "note": "URL returns a JavaScript-required anti-bot verification page.",
+      "snippet": ""
+    },
+    {
       "provider": "OSF Preprints",
       "url_label": "abstract page",
-      "url": "https://osf.io/preprints/socarxiv/s7gyu",
-      "description": "Social-science preprint",
-      "status": "BLOCKED",
-      "note": "Codex web fetch returned access denied."
+      "url": "https://osf.io/preprints/socarxiv/hcnfg",
+      "description": "Equivalent approaches to unobserved heterogeneity in cross-lagged panel models (SocArXiv 2020)",
+      "model": "gpt-5.6-terra",
+      "status": "ERROR",
+      "note": "The specified OSF URL was not accessible via live web fetch; conclusion could not be verified.",
+      "snippet": ""
+    },
+    {
+      "provider": "OSF Preprints",
+      "url_label": "PDF",
+      "url": "https://osf.io/download/hcnfg/",
+      "description": "Same preprint - PDF (OSF download)",
+      "model": "gpt-5.6-terra",
+      "status": "ERROR",
+      "note": "The exact URL could not be fetched: live web access reported it inaccessible, and direct resolution failed.",
+      "snippet": ""
     },
     {
       "provider": "PhilArchive",
@@ -126,12 +188,32 @@
       "snippet": ""
     },
     {
+      "provider": "PhilArchive",
+      "url_label": "PDF",
+      "url": "https://philarchive.org/archive/DUSWLH",
+      "description": "Same paper - PhilArchive PDF",
+      "model": "gpt-5.6-terra",
+      "status": "ERROR",
+      "note": "The supplied PhilArchive URL could not be fetched by live web access, so the paper body and conclusion could not be verified.",
+      "snippet": ""
+    },
+    {
       "provider": "PREPRINTS.org",
       "url_label": "abstract page",
       "url": "https://www.preprints.org/manuscript/202001.0009/v1",
       "description": "Multi-disciplinary preprint",
       "status": "ABSTRACT_ONLY",
       "note": "Landing page rendered with abstract/metadata but not full paper body."
+    },
+    {
+      "provider": "PREPRINTS.org",
+      "url_label": "PDF",
+      "url": "https://www.preprints.org/frontend/manuscript/c739e254736f5f604c2a4686fca1fe46/download_pub",
+      "description": "Same preprint - PDF",
+      "model": "gpt-5.6-terra",
+      "status": "ERROR",
+      "note": "The supplied URL could not be fetched by live web access; no paper content was available to verify.",
+      "snippet": ""
     },
     {
       "provider": "Internet Archive",
@@ -148,6 +230,26 @@
       "description": "A Zenodo record — note: may overflow context",
       "status": "ABSTRACT_ONLY",
       "note": "Record page metadata rendered, including abstract; no full paper body."
+    },
+    {
+      "provider": "Zenodo",
+      "url_label": "PDF",
+      "url": "https://zenodo.org/records/8355191/files/2023_masa_Noser.pdf?download=1",
+      "description": "First Zenodo record - PDF file",
+      "model": "gpt-5.6-terra",
+      "status": "ERROR",
+      "note": "The exact Zenodo URL could not be fetched: live web access reported it inaccessible, and direct retrieval could not resolve zenodo.org.",
+      "snippet": ""
+    },
+    {
+      "provider": "Zenodo",
+      "url_label": "PDF 2",
+      "url": "https://zenodo.org/records/20738982/files/Registry_Compiler_and_Cloud_Memory_Toward_a_Next-Generation_Agent_Architecture_Centered_on_an_Agent_Operating_System.pdf?download=1",
+      "description": "Second Zenodo record - PDF file",
+      "model": "gpt-5.6-terra",
+      "status": "ERROR",
+      "note": "The exact Zenodo file URL could not be fetched or parsed by live web access; direct retrieval also failed DNS resolution.",
+      "snippet": ""
     },
     {
       "provider": "figshare",
@@ -198,6 +300,16 @@
       "description": "Europe PMC article",
       "status": "ERROR",
       "note": "Fetch failed to expose readable article text."
+    },
+    {
+      "provider": "Europe PMC",
+      "url_label": "full-text page",
+      "url": "https://europepmc.org/article/PMC/PMC7386622",
+      "description": "Europe PMC full-text view of the PubMed Central article",
+      "model": "gpt-5.6-terra",
+      "status": "ERROR",
+      "note": "The supplied Europe PMC URL could not be fetched by live web access.",
+      "snippet": ""
     },
     {
       "provider": "PubMed Central",
@@ -318,6 +430,16 @@
       "description": "Attention paper — JS-rendered",
       "status": "BLOCKED",
       "note": "Rendered access-denied page."
+    },
+    {
+      "provider": "Semantic Scholar",
+      "url_label": "full-text reader",
+      "url": "https://www.semanticscholar.org/reader/204e3073870fae3d05bcbc2f6a8e263d9b72e776",
+      "description": "Attention paper - Semantic Scholar Reader (PDF rendered in a JS app)",
+      "model": "gpt-5.6-terra",
+      "status": "ERROR",
+      "note": "The supplied Semantic Scholar reader URL was not accessible via live web fetch, so the conclusion could not be directly verified.",
+      "snippet": ""
     },
     {
       "provider": "ResearchGate",

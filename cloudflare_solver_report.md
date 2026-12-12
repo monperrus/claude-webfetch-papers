@@ -21,7 +21,8 @@
 
 ## What is behind Cloudflare today
 
-15 of 40 URLs are served by Cloudflare. 9 of them challenge `curl_cffi` on every profile:
+15 of the first 40 URLs are served by Cloudflare. 9 of them challenge `curl_cffi` on every profile
+(the full-text URLs added later are summarized in the README):
 
 - bioRxiv full-text HTML (the PDF is behind Cloudflare too, but not challenged)
 - SSRN

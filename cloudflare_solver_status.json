@@ -66,7 +66,7 @@
     },
     {
       "provider": "arXiv",
-      "url_label": "HTML full text",
+      "url_label": "full-text HTML",
       "url": "https://arxiv.org/html/1706.03762",
       "behind_cloudflare": false,
       "cf_challenge_for_cffi": false,
@@ -176,7 +176,7 @@
     },
     {
       "provider": "ar5iv",
-      "url_label": "HTML",
+      "url_label": "full-text HTML",
       "url": "https://ar5iv.labs.arxiv.org/html/1706.03762",
       "behind_cloudflare": false,
       "cf_challenge_for_cffi": false,
@@ -231,7 +231,7 @@
     },
     {
       "provider": "bioRxiv",
-      "url_label": "HTML full text",
+      "url_label": "full-text HTML",
       "url": "https://www.biorxiv.org/content/10.1101/2020.02.07.937862v1.full",
       "behind_cloudflare": true,
       "cf_challenge_for_cffi": true,
@@ -341,7 +341,7 @@
     },
     {
       "provider": "medRxiv",
-      "url_label": "HTML full text",
+      "url_label": "full-text HTML",
       "url": "https://www.medrxiv.org/content/10.1101/2020.04.09.20059360v1.full",
       "behind_cloudflare": true,
       "cf_challenge_for_cffi": false,
@@ -891,7 +891,7 @@
     },
     {
       "provider": "Zenodo",
-      "url_label": "record page",
+      "url_label": "abstract page",
       "url": "https://zenodo.org/records/8355191",
       "behind_cloudflare": false,
       "cf_challenge_for_cffi": false,
@@ -946,7 +946,7 @@
     },
     {
       "provider": "Zenodo",
-      "url_label": "record page 2",
+      "url_label": "abstract page 2",
       "url": "https://zenodo.org/records/20738982",
       "behind_cloudflare": false,
       "cf_challenge_for_cffi": false,
@@ -1001,7 +1001,7 @@
     },
     {
       "provider": "figshare",
-      "url_label": "direct download",
+      "url_label": "PDF download",
       "url": "https://figshare.com/ndownloader/articles/25674000/versions/1",
       "behind_cloudflare": false,
       "cf_challenge_for_cffi": false,
@@ -1056,7 +1056,7 @@
     },
     {
       "provider": "HAL",
-      "url_label": "record page",
+      "url_label": "abstract page",
       "url": "https://hal.science/hal-04582397",
       "behind_cloudflare": false,
       "cf_challenge_for_cffi": false,
@@ -1221,7 +1221,7 @@
     },
     {
       "provider": "CORE",
-      "url_label": "reader page",
+      "url_label": "full-text reader",
       "url": "https://core.ac.uk/reader/656680140",
       "behind_cloudflare": true,
       "cf_challenge_for_cffi": true,
@@ -1276,7 +1276,7 @@
     },
     {
       "provider": "Europe PMC",
-      "url_label": "article page",
+      "url_label": "abstract page",
       "url": "https://europepmc.org/article/PPR/PPR155699",
       "behind_cloudflare": true,
       "cf_challenge_for_cffi": false,
@@ -1331,7 +1331,7 @@
     },
     {
       "provider": "PubMed Central",
-      "url_label": "article page",
+      "url_label": "full-text page",
       "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7386622/",
       "behind_cloudflare": false,
       "cf_challenge_for_cffi": false,
@@ -1386,7 +1386,7 @@
     },
     {
       "provider": "PLOS ONE",
-      "url_label": "article page",
+      "url_label": "full-text page",
       "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0230068",
       "behind_cloudflare": false,
       "cf_challenge_for_cffi": false,
@@ -1441,7 +1441,7 @@
     },
     {
       "provider": "eLife",
-      "url_label": "article page",
+      "url_label": "full-text page",
       "url": "https://elifesciences.org/articles/84478",
       "behind_cloudflare": false,
       "cf_challenge_for_cffi": false,
@@ -1496,7 +1496,7 @@
     },
     {
       "provider": "F1000Research",
-      "url_label": "article page",
+      "url_label": "full-text page",
       "url": "https://f1000research.com/articles/9-58",
       "behind_cloudflare": true,
       "cf_challenge_for_cffi": false,
@@ -1551,7 +1551,7 @@
     },
     {
       "provider": "PeerJ",
-      "url_label": "article page",
+      "url_label": "full-text page",
       "url": "https://peerj.com/articles/13500/",
       "behind_cloudflare": true,
       "cf_challenge_for_cffi": false,
@@ -1606,7 +1606,7 @@
     },
     {
       "provider": "OpenReview",
-      "url_label": "forum page",
+      "url_label": "abstract page (forum)",
       "url": "https://openreview.net/forum?id=rJ4km2R5t7",
       "behind_cloudflare": false,
       "cf_challenge_for_cffi": false,
@@ -1716,7 +1716,7 @@
     },
     {
       "provider": "IEEE Xplore",
-      "url_label": "abstract page",
+      "url_label": "full-text page",
       "url": "https://ieeexplore.ieee.org/document/10845793/",
       "behind_cloudflare": false,
       "cf_challenge_for_cffi": false,
@@ -2046,7 +2046,7 @@
     },
     {
       "provider": "NeurIPS",
-      "url_label": "Paper PDF",
+      "url_label": "PDF",
       "url": "https://proceedings.neurips.cc/paper_files/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf",
       "behind_cloudflare": false,
       "cf_challenge_for_cffi": false,
@@ -2101,7 +2101,7 @@
     },
     {
       "provider": "Semantic Scholar",
-      "url_label": "paper page",
+      "url_label": "abstract page",
       "url": "https://www.semanticscholar.org/paper/Attention-is-All-you-Need-Vaswani-Shazeer/204e3073870fae3d05bcbc2f6a8e263d9b72e776",
       "behind_cloudflare": false,
       "cf_challenge_for_cffi": false,
@@ -2155,63 +2155,8 @@
       }
     },
     {
-      "provider": "GitHub Pages",
-      "url_label": "github.io page",
-      "url": "https://jalammar.github.io/illustrated-transformer/",
-      "behind_cloudflare": false,
-      "cf_challenge_for_cffi": false,
-      "cffi": {
-        "firefox133": {
-          "http_code": 200,
-          "server": "GitHub.com",
-          "cf_ray": false,
-          "cf_mitigated": null,
-          "content_type": "text/html; charset=utf-8",
-          "length": 47552,
-          "challenge_text": false,
-          "title": "The Illustrated Transformer \u2013 Jay Alammar \u2013 Visualizing machine learning one concept at a time."
-        },
-        "chrome131": {
-          "http_code": 200,
-          "server": "GitHub.com",
-          "cf_ray": false,
-          "cf_mitigated": null,
-          "content_type": "text/html; charset=utf-8",
-          "length": 47552,
-          "challenge_text": false,
-          "title": "The Illustrated Transformer \u2013 Jay Alammar \u2013 Visualizing machine learning one concept at a time."
-        }
-      },
-      "solvers": {
-        "flaresolverr": {
-          "ok": true,
-          "api_http_code": 200,
-          "message": "Challenge not detected!",
-          "http_code": 200,
-          "final_url": "https://jalammar.github.io/illustrated-transformer/",
-          "title": "The Illustrated Transformer \u2013 Jay Alammar \u2013 Visualizing machine learning one concept at a time.",
-          "length": 46949,
-          "text_chars": 25832,
-          "challenge_text": false,
-          "cf_clearance": false
-        },
-        "byparr": {
-          "ok": true,
-          "api_http_code": 200,
-          "message": "Success",
-          "http_code": 200,
-          "final_url": "https://jalammar.github.io/illustrated-transformer/",
-          "title": "The Illustrated Transformer \u2013 Jay Alammar \u2013 Visualizing machine learning one concept at a time.",
-          "length": 46951,
-          "text_chars": 25832,
-          "challenge_text": false,
-          "cf_clearance": false
-        }
-      }
-    },
-    {
       "provider": "ResearchGate",
-      "url_label": "paper page",
+      "url_label": "abstract page",
       "url": "https://www.researchgate.net/publication/220365399",
       "behind_cloudflare": true,
       "cf_challenge_for_cffi": true,

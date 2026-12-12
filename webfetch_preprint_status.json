@@ -15,7 +15,7 @@
     },
     {
       "provider": "arXiv",
-      "url_label": "HTML full text",
+      "url_label": "full-text HTML",
       "url": "https://arxiv.org/html/1706.03762",
       "description": "Attention Is All You Need — HTML",
       "status": "FULL_TEXT",
@@ -35,7 +35,7 @@
     },
     {
       "provider": "ar5iv",
-      "url_label": "HTML",
+      "url_label": "full-text HTML",
       "url": "https://ar5iv.labs.arxiv.org/html/1706.03762",
       "description": "arXiv HTML mirror — same paper",
       "status": "FULL_TEXT",
@@ -45,7 +45,7 @@
     },
     {
       "provider": "bioRxiv",
-      "url_label": "HTML full text",
+      "url_label": "full-text HTML",
       "url": "https://www.biorxiv.org/content/10.1101/2020.02.07.937862v1.full",
       "description": "A COVID-19 preprint (SARS-CoV-2 genome)",
       "status": "ERROR",
@@ -65,7 +65,7 @@
     },
     {
       "provider": "medRxiv",
-      "url_label": "HTML full text",
+      "url_label": "full-text HTML",
       "url": "https://www.medrxiv.org/content/10.1101/2020.04.09.20059360v1.full",
       "description": "A COVID-19 clinical preprint",
       "status": "ERROR",
@@ -165,7 +165,7 @@
     },
     {
       "provider": "Zenodo",
-      "url_label": "record page",
+      "url_label": "abstract page",
       "url": "https://zenodo.org/records/8355191",
       "description": "A Zenodo record — note: may overflow context",
       "status": "OVERFLOW",
@@ -175,7 +175,7 @@
     },
     {
       "provider": "Zenodo",
-      "url_label": "record page 2",
+      "url_label": "abstract page 2",
       "url": "https://zenodo.org/records/20738982",
       "description": "Registry, Compiler, and Cloud Memory preprint — second Zenodo record",
       "status": "ABSTRACT_ONLY",
@@ -185,7 +185,7 @@
     },
     {
       "provider": "figshare",
-      "url_label": "direct download",
+      "url_label": "PDF download",
       "url": "https://figshare.com/ndownloader/articles/25674000/versions/1",
       "description": "figshare ndownloader direct link",
       "status": "ERROR",
@@ -195,7 +195,7 @@
     },
     {
       "provider": "HAL",
-      "url_label": "record page",
+      "url_label": "abstract page",
       "url": "https://hal.science/hal-04582397",
       "description": "HAL Science record",
       "status": "BLOCKED",
@@ -225,7 +225,7 @@
     },
     {
       "provider": "CORE",
-      "url_label": "reader page",
+      "url_label": "full-text reader",
       "url": "https://core.ac.uk/reader/656680140",
       "description": "HInter: Exposing Hidden Intersectional Bias in LLMs (CORE-hosted PDF in reader)",
       "status": "ERROR",
@@ -235,7 +235,7 @@
     },
     {
       "provider": "Europe PMC",
-      "url_label": "article page",
+      "url_label": "abstract page",
       "url": "https://europepmc.org/article/PPR/PPR155699",
       "description": "Europe PMC article",
       "status": "ERROR",
@@ -245,7 +245,7 @@
     },
     {
       "provider": "PubMed Central",
-      "url_label": "article page",
+      "url_label": "full-text page",
       "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7386622/",
       "description": "NIH PMC — static HTML",
       "status": "FULL_TEXT",
@@ -255,7 +255,7 @@
     },
     {
       "provider": "PLOS ONE",
-      "url_label": "article page",
+      "url_label": "full-text page",
       "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0230068",
       "description": "PLOS ONE article",
       "status": "FULL_TEXT",
@@ -265,7 +265,7 @@
     },
     {
       "provider": "eLife",
-      "url_label": "article page",
+      "url_label": "full-text page",
       "url": "https://elifesciences.org/articles/84478",
       "description": "eLife article",
       "status": "ERROR",
@@ -275,7 +275,7 @@
     },
     {
       "provider": "F1000Research",
-      "url_label": "article page",
+      "url_label": "full-text page",
       "url": "https://f1000research.com/articles/9-58",
       "description": "F1000Research article",
       "status": "ERROR",
@@ -285,7 +285,7 @@
     },
     {
       "provider": "PeerJ",
-      "url_label": "article page",
+      "url_label": "full-text page",
       "url": "https://peerj.com/articles/13500/",
       "description": "PeerJ article",
       "status": "ERROR",
@@ -295,7 +295,7 @@
     },
     {
       "provider": "OpenReview",
-      "url_label": "forum page",
+      "url_label": "abstract page (forum)",
       "url": "https://openreview.net/forum?id=rJ4km2R5t7",
       "description": "ICLR submission (OpenReview)",
       "status": "ERROR",
@@ -315,7 +315,7 @@
     },
     {
       "provider": "IEEE Xplore",
-      "url_label": "abstract page",
+      "url_label": "full-text page",
       "url": "https://ieeexplore.ieee.org/document/7780459",
       "description": "Deep Residual Learning for Image Recognition (CVPR 2016)",
       "status": "ERROR",
@@ -375,7 +375,7 @@
     },
     {
       "provider": "NeurIPS",
-      "url_label": "Paper PDF",
+      "url_label": "PDF",
       "url": "https://proceedings.neurips.cc/paper_files/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf",
       "description": "NeurIPS 2017 — Attention paper (full paper PDF)",
       "status": "FULL_TEXT",
@@ -385,7 +385,7 @@
     },
     {
       "provider": "Semantic Scholar",
-      "url_label": "paper page",
+      "url_label": "abstract page",
       "url": "https://www.semanticscholar.org/paper/Attention-is-All-you-Need-Vaswani-Shazeer/204e3073870fae3d05bcbc2f6a8e263d9b72e776",
       "description": "Attention paper — JS-rendered",
       "status": "ABSTRACT_ONLY",
@@ -394,18 +394,8 @@
       "curl_http_code": 202
     },
     {
-      "provider": "GitHub Pages",
-      "url_label": "github.io page",
-      "url": "https://jalammar.github.io/illustrated-transformer/",
-      "description": "Long-form technical article on GitHub Pages (github.io)",
-      "status": "ABSTRACT_ONLY",
-      "snippet": "I'll fetch that URL for you. This is not an academic paper - it's a blog post/tutorial article titled \"The Illustrated Transformer\" by Jay Alammar. The full body text is accessible and readable.\n\nHowever, looking through the content, I cannot find a ",
-      "curl_command": "curl -s -o /dev/null -w \"%{http_code}\" -L --max-time 20 -A \"Mozilla/5.0\" \"https://jalammar.github.io/illustrated-transformer/\"",
-      "curl_http_code": 200
-    },
-    {
       "provider": "ResearchGate",
-      "url_label": "paper page",
+      "url_label": "abstract page",
       "url": "https://www.researchgate.net/publication/220365399",
       "description": "Control: known login wall",
       "status": "ERROR",

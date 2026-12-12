@@ -21,9 +21,9 @@
 
 ## What is behind Cloudflare today
 
-15 of 41 URLs are served by Cloudflare. 9 of them challenge `curl_cffi` on every profile:
+15 of 40 URLs are served by Cloudflare. 9 of them challenge `curl_cffi` on every profile:
 
-- bioRxiv HTML full text (the PDF is behind Cloudflare too, but not challenged)
+- bioRxiv full-text HTML (the PDF is behind Cloudflare too, but not challenged)
 - SSRN
 - TechRxiv, ChemRxiv: new since 2026-11-28, when `curl_cffi` `chrome124` got 200 on both
 - PhilArchive
@@ -44,8 +44,8 @@ passes), and F1000Research. Zenodo is not Cloudflare: its nginx serves a
 | SSRN | 0/4 (1/4 on the dead fixture) | **4/4** | abstract page (new fixture 4573321) |
 | TechRxiv | 1/4 | **3/4** | abstract page |
 | ChemRxiv | 1/4 | 0/4 (timeout) | abstract page |
-| PhilArchive | 0/4 | **4/4** | record page (new fixture DUSWLH) |
-| CORE reader | 0/4 | **4/4** | reader page (new fixture 656680140); PDF text in 1/4 runs only |
+| PhilArchive | 0/4 | **4/4** | abstract page (new fixture DUSWLH) |
+| CORE reader | 0/4 | **4/4** | full-text reader (new fixture 656680140); PDF text in 1/4 runs only |
 | ACM DL abstract | **4/4** | 1/4 | abstract page |
 | ACM DL PDF | 0/4 (159-byte `<embed>`) | 4/4, partial | pdf.js viewer HTML: only the rendered pages' text (8–15k chars of a 16-page paper) |
 | ResearchGate | 0/4 | 0/4 | still the `researchgate.net` block page (2.8 kB), even with a `cf_clearance` cookie |

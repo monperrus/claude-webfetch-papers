@@ -39,7 +39,7 @@ Three scripts, three questions:
 | PhilArchive | 403 | 403 | 403 (all 4 profiles tried) | same |
 | ResearchGate | 403 | 403 | 403 / 429 (all profiles) | same |
 
-Full-matrix run (all 41 URLs, `chrome124`) is in `cffi_requests_status.json`;
+Full-matrix run (all URLs, `chrome124`) is in `cffi_requests_status.json`;
 the isolation run is `cffi_isolation_test.py`'s stdout (not persisted to JSON,
 rerun to reproduce — it's cheap, ~12 URLs × 3 requests).
 
@@ -100,6 +100,6 @@ useful but partial workaround:
 ## Reproduce
 
 ```bash
-python3 cffi_requests_test.py      # full 41-URL matrix vs curl_cffi chrome124
+python3 cffi_requests_test.py      # full URL matrix vs curl_cffi chrome124
 python3 cffi_isolation_test.py     # bare-UA vs full-headers vs curl_cffi, on the 12 baseline-403 URLs
 ```

@@ -17,7 +17,7 @@
       "content_length": 187244,
       "error": null,
       "provider": "arXiv",
-      "url_label": "HTML full text",
+      "url_label": "full-text HTML",
       "url": "https://arxiv.org/html/1706.03762",
       "curl_http_code": 200
     },
@@ -37,7 +37,7 @@
       "content_length": 167302,
       "error": null,
       "provider": "ar5iv",
-      "url_label": "HTML",
+      "url_label": "full-text HTML",
       "url": "https://ar5iv.labs.arxiv.org/html/1706.03762",
       "curl_http_code": 200
     },
@@ -47,7 +47,7 @@
       "content_length": 12010,
       "error": null,
       "provider": "bioRxiv",
-      "url_label": "HTML full text",
+      "url_label": "full-text HTML",
       "url": "https://www.biorxiv.org/content/10.1101/2020.02.07.937862v1.full",
       "curl_http_code": 200
     },
@@ -67,7 +67,7 @@
       "content_length": 289501,
       "error": null,
       "provider": "medRxiv",
-      "url_label": "HTML full text",
+      "url_label": "full-text HTML",
       "url": "https://www.medrxiv.org/content/10.1101/2020.04.09.20059360v1.full",
       "curl_http_code": 403
     },
@@ -177,7 +177,7 @@
       "content_length": 763,
       "error": null,
       "provider": "Zenodo",
-      "url_label": "record page",
+      "url_label": "abstract page",
       "url": "https://zenodo.org/records/8355191",
       "curl_http_code": 403
     },
@@ -187,7 +187,7 @@
       "content_length": 763,
       "error": null,
       "provider": "Zenodo",
-      "url_label": "record page 2",
+      "url_label": "abstract page 2",
       "url": "https://zenodo.org/records/20738982",
       "curl_http_code": 403
     },
@@ -197,7 +197,7 @@
       "content_length": 2009,
       "error": null,
       "provider": "figshare",
-      "url_label": "direct download",
+      "url_label": "PDF download",
       "url": "https://figshare.com/ndownloader/articles/25674000/versions/1",
       "curl_http_code": 202
     },
@@ -207,7 +207,7 @@
       "content_length": 12612,
       "error": null,
       "provider": "HAL",
-      "url_label": "record page",
+      "url_label": "abstract page",
       "url": "https://hal.science/hal-04582397",
       "curl_http_code": 200
     },
@@ -237,7 +237,7 @@
       "content_length": 5962,
       "error": null,
       "provider": "CORE",
-      "url_label": "reader page",
+      "url_label": "full-text reader",
       "url": "https://core.ac.uk/reader/96721350",
       "curl_http_code": 410
     },
@@ -247,7 +247,7 @@
       "content_length": 28185,
       "error": null,
       "provider": "Europe PMC",
-      "url_label": "article page",
+      "url_label": "abstract page",
       "url": "https://europepmc.org/article/PPR/PPR155699",
       "curl_http_code": 200
     },
@@ -257,7 +257,7 @@
       "content_length": 20351,
       "error": null,
       "provider": "PubMed Central",
-      "url_label": "article page",
+      "url_label": "full-text page",
       "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7386622/",
       "curl_http_code": 200
     },
@@ -267,7 +267,7 @@
       "content_length": 210979,
       "error": null,
       "provider": "PLOS ONE",
-      "url_label": "article page",
+      "url_label": "full-text page",
       "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0230068",
       "curl_http_code": 200
     },
@@ -277,7 +277,7 @@
       "content_length": 89780,
       "error": null,
       "provider": "eLife",
-      "url_label": "article page",
+      "url_label": "full-text page",
       "url": "https://elifesciences.org/articles/84478",
       "curl_http_code": 406
     },
@@ -287,7 +287,7 @@
       "content_length": 315882,
       "error": null,
       "provider": "F1000Research",
-      "url_label": "article page",
+      "url_label": "full-text page",
       "url": "https://f1000research.com/articles/9-58",
       "curl_http_code": 200
     },
@@ -297,7 +297,7 @@
       "content_length": 204618,
       "error": null,
       "provider": "PeerJ",
-      "url_label": "article page",
+      "url_label": "full-text page",
       "url": "https://peerj.com/articles/13500/",
       "curl_http_code": 403
     },
@@ -307,7 +307,7 @@
       "content_length": 4787,
       "error": null,
       "provider": "OpenReview",
-      "url_label": "forum page",
+      "url_label": "abstract page (forum)",
       "url": "https://openreview.net/forum?id=rJ4km2R5t7",
       "curl_http_code": 200
     },
@@ -327,7 +327,7 @@
       "content_length": 2055,
       "error": null,
       "provider": "IEEE Xplore",
-      "url_label": "abstract page",
+      "url_label": "full-text page",
       "url": "https://ieeexplore.ieee.org/document/10845793/",
       "curl_http_code": null
     },
@@ -387,7 +387,7 @@
       "content_length": 569417,
       "error": null,
       "provider": "NeurIPS",
-      "url_label": "Paper PDF",
+      "url_label": "PDF",
       "url": "https://proceedings.neurips.cc/paper_files/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf",
       "curl_http_code": 200
     },
@@ -397,19 +397,9 @@
       "content_length": 2061,
       "error": null,
       "provider": "Semantic Scholar",
-      "url_label": "paper page",
+      "url_label": "abstract page",
       "url": "https://www.semanticscholar.org/paper/Attention-is-All-you-Need-Vaswani-Shazeer/204e3073870fae3d05bcbc2f6a8e263d9b72e776",
       "curl_http_code": 202
-    },
-    {
-      "http_code": 200,
-      "final_url": "https://jalammar.github.io/illustrated-transformer/",
-      "content_length": 47552,
-      "error": null,
-      "provider": "GitHub Pages",
-      "url_label": "github.io page",
-      "url": "https://jalammar.github.io/illustrated-transformer/",
-      "curl_http_code": 200
     },
     {
       "http_code": 403,
@@ -417,7 +407,7 @@
       "content_length": 1717,
       "error": null,
       "provider": "ResearchGate",
-      "url_label": "paper page",
+      "url_label": "abstract page",
       "url": "https://www.researchgate.net/publication/220365399",
       "curl_http_code": 403
     }
